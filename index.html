@@ -854,7 +854,7 @@ function card(d) {
 const mini = d => `<div class="mini">${thumb(d, { title: false, badges: false })}</div>`;
 
 // ---------- Home ----------
-const upcoming = () => DATA.filter(d => d.format === "live" && parseUTC(d.end) > new Date()).sort((a, b) => parseUTC(a.start) - parseUTC(b.start));
+const upcoming = () => DATA.filter(d => d.format === "live" && parseUTC(d.end) > TODAY).sort((a, b) => parseUTC(a.start) - parseUTC(b.start));
 function eventRow(d) {
   const x = dt(d.date);
   return `<div class="event"><div class="date-block"><small>${MON[x.getMonth()]}</small><b>${x.getDate()}</b></div>
@@ -972,7 +972,7 @@ function retrieve(q) {
   toks = toks.concat(...toks.map(t => (SYN[t] || SYN[t.replace(/s$/, "")] || "").split(" ").filter(Boolean)));
   const scored = DATA.map(d => { const kw = d.kw.toLowerCase(), ti = d.title.toLowerCase(), su = d.subject.toLowerCase(), de = d.desc.toLowerCase();
     let s = 0; toks.forEach(t => { if (t.length < 3) return; if (kw.includes(t)) s += 3; if (ti.includes(t)) s += 2; if (su.includes(t)) s += 2; if (de.includes(t)) s += 1; });
-    if (s && d.format === "live" && parseUTC(d.end) > new Date()) s += 1; return { d, s }; });
+    if (s && d.format === "live" && parseUTC(d.end) > TODAY) s += 1; return { d, s }; });
   return scored.filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 3).map(x => x.d);
 }
 function compose(q, hits) {

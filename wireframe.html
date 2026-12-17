@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WIREFRAME Â· National Academy for AI Instruction</title>
+<meta name="description" content="Free AI training and lessons for AFT members, by teachers, for teachers. From the National Academy for AI Instruction and Share My Lesson.">
+<style>:root {
+  color-scheme: light;
+  /* Event photos from the Academy (each inlined once, referenced via var) */
+  --ph-hero: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  --ph-coach: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  --ph-hands: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  --ph-talk: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  --ph-room: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  --ph-raise: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxMjAgODAnIHByZXNlcnZlQXNwZWN0UmF0aW89J25vbmUnPjxyZWN0IHdpZHRoPScxMjAnIGhlaWdodD0nODAnIGZpbGw9JyNkOWQ5ZDknLz48cGF0aCBkPSdNMCAwTDEyMCA4ME0xMjAgMEwwIDgwJyBzdHJva2U9JyNiOGI4YjgnIHN0cm9rZS13aWR0aD0nMS41JyB2ZWN0b3ItZWZmZWN0PSdub24tc2NhbGluZy1zdHJva2UnLz48L3N2Zz4=);
+  /* Theme variables mapped to the AFT red / white / blue palette */
+  --cp-bg: #ffffff;
+  --cp-bg-elevated: #f3f6fa;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #eef3f9;
+  --cp-border: #d5dde7;
+  --cp-border-strong: #8b97a8;
+  --cp-text: #13243b;
+  --cp-text-muted: #4c596b;
+  --cp-text-soft: #6d6e70;
+  --cp-accent: #d12629;
+  --cp-accent-hover: #a91d20;
+  --cp-accent-soft: rgba(209, 38, 41, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #1d7a3e;
+  --cp-danger: #d12629;
+  --cp-warning: #f59e0b;
+  --cp-link: #0066b3;
+  --cp-shadow: 0 14px 40px rgba(11, 45, 85, 0.14);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.9);
+  --cp-panel-strong: rgba(255, 255, 255, 0.97);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(0, 102, 179, 0.14);
+  /* AFT brand */
+  --aft-blue: #0066b3;
+  --aft-blue-dark: #004f8c;
+  --aft-navy: #0b2d55;
+  --aft-navy-deep: #071e3b;
+  --aft-red: #d12629;
+  --aft-red-dark: #a91d20;
+  --aft-gray: #6d6e70;
+  --aft-blue-tint: #e8f1f9;
+  --aft-white: #ffffff;
+  --on-brand: #ffffff;
+  --on-brand-muted: rgba(255, 255, 255, 0.82);
+  --on-brand-line: rgba(255, 255, 255, 0.32);
+  --heading: var(--aft-navy);
+  --logo-filter: none;
+  --card-shadow: 0 0 2px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.14);
+  --display: "Roboto Condensed", Bahnschrift, "Arial Narrow", "Segoe UI", sans-serif;
+  --r: 4px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+body { margin: 0; background: var(--cp-bg); color: var(--cp-text); font-family: "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif; font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+svg { display: block; }
+img { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--aft-blue); outline-offset: 2px; }
+.wrap { width: min(1200px, 100% - 40px); margin: 0 auto; }
+.eyebrow { font-family: var(--display); font-size: 14px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--cp-accent); display: inline-flex; align-items: center; gap: 10px; }
+.eyebrow::before { content: ""; width: 24px; height: 4px; background: currentColor; flex: none; }
+.eyebrow.plain::before { display: none; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.15; }
+h2.section-title { font-family: var(--display); font-size: clamp(30px, 3.4vw, 44px); font-weight: 800; text-transform: uppercase; letter-spacing: -0.005em; line-height: 1.02; color: var(--heading); margin-top: 8px; }
+.section { padding: 80px 0; }
+.section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 32px; flex-wrap: wrap; }
+.section-head p { margin: 10px 0 0; color: var(--cp-text-muted); max-width: 640px; font-size: 17px; }
+.muted { color: var(--cp-text-muted); }
+.tint { background: var(--cp-bg-elevated); }
+
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: var(--r); padding: 11px 20px; font-family: var(--display); font-weight: 700; font-size: 16px; letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border: 2px solid transparent; transition: background .15s, border-color .15s, color .15s; white-space: nowrap; }
+.btn-primary { background: var(--aft-red); color: var(--aft-white); }
+.btn-primary:hover { background: var(--aft-red-dark); }
+.btn-ghost { background: transparent; border-color: var(--aft-blue); color: var(--aft-blue); }
+.btn-ghost:hover { background: var(--aft-blue); color: var(--aft-white); }
+.btn-onbrand { background: var(--aft-white); color: var(--aft-navy); }
+.btn-onbrand:hover { background: var(--aft-blue-tint); }
+.btn-outline-onbrand { border-color: var(--aft-white); color: var(--aft-white); background: transparent; }
+.btn-outline-onbrand:hover { background: var(--aft-white); color: var(--aft-navy); }
+.btn-sm { padding: 7px 14px; font-size: 14px; }
+.link-arrow { color: var(--cp-link); font-family: var(--display); font-weight: 700; font-size: 16px; text-transform: uppercase; letter-spacing: .04em; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; background: none; border: 0; padding: 0; }
+.link-arrow:hover { text-decoration: underline; text-underline-offset: 4px; }
+.flag { height: 8px; background: linear-gradient(var(--aft-red) 0 50%, var(--aft-blue) 50% 100%); }
+
+/* ---------- Header ---------- */
+.announce { background: var(--aft-navy); color: var(--on-brand); font-size: 14px; text-align: center; padding: 8px 16px; }
+.announce strong { font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 15px; }
+.announce a { font-weight: 700; color: var(--on-brand); text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--aft-red); text-decoration-thickness: 2px; }
+header.site { position: sticky; top: 0; z-index: 40; background: var(--cp-surface); border-bottom: 4px solid var(--aft-red); box-shadow: 0 1px 0 var(--cp-border); }
+.nav { display: flex; align-items: center; gap: 20px; height: 84px; position: relative; }
+.brand { display: flex; align-items: center; text-decoration: none; flex: none; }
+.logo { height: 58px; width: auto; filter: var(--logo-filter); margin-left: -10px; }
+.nav-links { display: flex; gap: 2px; }
+.nav-links a { font-family: var(--display); text-transform: uppercase; letter-spacing: .05em; text-decoration: none; padding: 8px 11px; font-weight: 700; font-size: 16px; white-space: nowrap; color: var(--heading); position: relative; }
+.nav-links a::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; background: var(--aft-red); transform: scaleX(0); transition: transform .15s; }
+.nav-links a:hover::after, .nav-links a.active::after { transform: none; }
+.nav-links a.active { color: var(--aft-red); }
+.nav-right { margin-left: auto; display: flex; gap: 8px; align-items: center; }
+.ask-trigger { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: var(--r); border: 1px solid var(--cp-border); background: var(--cp-bg-elevated); color: var(--cp-text-muted); min-width: 210px; font-size: 14px; }
+.ask-trigger:hover { border-color: var(--aft-blue); }
+.ask-trigger kbd { margin-left: auto; font-family: Consolas, "Courier New", monospace; font-size: 11px; border: 1px solid var(--cp-border); border-radius: 3px; padding: 1px 5px; background: var(--cp-surface); }
+.spark { color: var(--aft-blue); }
+.icon-btn { background: none; border: 1px solid var(--cp-border); border-radius: var(--r); padding: 9px 10px; display: inline-grid; place-items: center; color: var(--heading); }
+.icon-btn:hover { border-color: var(--aft-blue); }
+.menu-btn { display: none; }
+@media (max-width: 1240px) { .nav-links a { padding: 8px 8px; font-size: 15px; } .nav { gap: 14px; } }
+@media (max-width: 1360px) { .ask-trigger { min-width: 0; } .ask-trigger .lbl, .ask-trigger kbd { display: none; } }
+@media (max-width: 1080px) { .nav-right .btn-primary { display: none; } }
+@media (max-width: 960px) {
+  .nav-links { display: none; position: absolute; top: 88px; left: -20px; right: -20px; flex-direction: column; background: var(--cp-surface); border-bottom: 4px solid var(--aft-red); padding: 12px 20px; }
+  .nav-links.open { display: flex; }
+  .menu-btn { display: inline-grid; }
+  .nav-right .btn-primary { display: none; }
+  .logo { height: 46px; }
+}
+
+/* ---------- Hero ---------- */
+.hero { background: linear-gradient(90deg, rgba(0,102,179,.95) 0%, rgba(0,102,179,.8) 30%, rgba(0,102,179,.55) 60%), var(--ph-hero) center 35% / cover; color: var(--on-brand); position: relative; overflow: hidden; }
+.hero .eyebrow { color: var(--on-brand); }
+.hero .eyebrow::before { background: var(--aft-red); }
+.hero h1 { font-family: var(--display); font-size: clamp(44px, 5.6vw, 76px); font-weight: 800; text-transform: uppercase; line-height: .95; letter-spacing: -0.01em; margin: 18px 0 22px; }
+.hero h1 em { font-style: normal; white-space: nowrap; background: var(--aft-red); padding: 0 .12em; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.hero-sub { font-size: clamp(17px, 1.6vw, 20px); color: var(--on-brand-muted); max-width: 620px; margin: 0 0 28px; }
+.ask-box { background: var(--cp-surface); color: var(--cp-text); border-radius: var(--r); padding: 6px; display: flex; gap: 8px; align-items: center; box-shadow: var(--cp-shadow); max-width: 640px; border: 2px solid var(--cp-surface); }
+.ask-box:focus-within { border-color: var(--aft-red); }
+.ask-box .ico { margin-left: 10px; flex: none; color: var(--aft-blue); }
+.ask-box input { flex: 1; border: 0; outline: 0; background: transparent; font: inherit; font-size: 17px; color: var(--cp-text); padding: 10px 4px; min-width: 0; }
+.ask-box input::placeholder { color: var(--cp-text-soft); }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.chip { border: 1px solid var(--cp-border); background: var(--cp-surface); color: var(--cp-text); padding: 6px 12px; border-radius: var(--r); font-size: 14px; font-weight: 600; }
+.chip:hover { border-color: var(--aft-blue); color: var(--aft-blue); }
+.chip.active { background: var(--aft-blue); border-color: var(--aft-blue); color: var(--aft-white); }
+.doors { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.door { display: flex; flex-direction: column; gap: 8px; padding: 18px 20px 18px; background: var(--cp-surface); color: var(--cp-text); text-decoration: none; text-align: left; font: inherit; border: 0; border-radius: var(--r); border-bottom: 4px solid var(--aft-red); box-shadow: var(--cp-shadow); transition: transform .15s; cursor: pointer; }
+.door:hover { transform: translateY(-3px); }
+.door-brand { font-family: var(--display); font-weight: 800; text-transform: uppercase; font-size: 14px; letter-spacing: .06em; line-height: 1.1; color: var(--aft-red); }
+.door-meta { font-size: 13px; font-weight: 600; color: var(--cp-text-soft); }
+.door h3 { font-family: var(--display); text-transform: uppercase; font-size: 24px; font-weight: 800; line-height: 1; margin: 0; color: var(--heading); }
+.door p { margin: 0; font-size: 14.5px; color: var(--cp-text-muted); flex: 1; }
+.door-go { font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--cp-link); display: inline-flex; align-items: center; gap: 6px; margin-top: 4px; }
+.hvc-inner { padding: 96px 0 150px; }
+.hvc-inner h1 { max-width: 900px; }
+.hvc-bar-wrap { position: relative; margin-top: -88px; }
+.hvc-bar { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--cp-surface); border-radius: var(--r); box-shadow: var(--cp-shadow); overflow: hidden; border-bottom: 5px solid var(--aft-red); }
+.hvc-tile { position: relative; display: grid; grid-template-columns: 48px 1fr; column-gap: 16px; align-content: start; padding: 28px 56px 28px 26px; background: none; border: 0; font: inherit; color: var(--cp-text); text-align: left; text-decoration: none; cursor: pointer; transition: background .15s; }
+.hvc-tile + .hvc-tile { border-left: 1px solid var(--cp-border); }
+.hvc-tile:hover { background: var(--cp-surface-soft); }
+.hvc-ico { grid-row: span 3; width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: var(--aft-blue); color: var(--aft-white); }
+.hvc-tile:first-child .hvc-ico { background: var(--aft-red); }
+.hvc-k { font-family: var(--display); font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; color: var(--aft-red); }
+.hvc-tile b { font-family: var(--display); font-size: 26px; font-weight: 800; text-transform: uppercase; line-height: 1.05; color: var(--heading); margin: 2px 0 6px; }
+.hvc-tile small { font-size: 14px; color: var(--cp-text-muted); }
+.hvc-go { position: absolute; right: 22px; top: 50%; transform: translateY(-50%); color: var(--aft-blue); transition: transform .15s; }
+.hvc-tile:hover .hvc-go { transform: translate(4px, -50%); }
+.section.starters { padding-top: 64px; padding-bottom: 0; }
+.starters .door { border: 1px solid var(--cp-border); border-bottom: 4px solid var(--aft-red); box-shadow: none; }
+@media (max-width: 900px) { .hvc-bar { grid-template-columns: 1fr; } .hvc-tile + .hvc-tile { border-left: 0; border-top: 1px solid var(--cp-border); } .hvc-inner { padding: 64px 0 120px; } }
+#path, #starters { scroll-margin-top: 90px; }
+@media (max-width: 600px) { .doors { grid-template-columns: 1fr; } }
+.answer { margin-top: 16px; background: var(--cp-surface); color: var(--cp-text); border-radius: var(--r); padding: 18px 20px; box-shadow: var(--cp-shadow); max-width: 640px; display: none; border-top: 4px solid var(--aft-red); }
+.answer.show { display: block; animation: rise .3s ease; }
+.answer-head { display: flex; align-items: center; gap: 8px; font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-size: 14px; font-weight: 700; color: var(--aft-blue); margin-bottom: 8px; }
+.answer-text { font-size: 15px; }
+.caret { display: inline-block; width: 7px; height: 16px; background: var(--aft-red); vertical-align: -2px; animation: blink 1s steps(2) infinite; }
+.answer-sources { display: grid; gap: 8px; margin-top: 12px; }
+.src { display: flex; gap: 12px; align-items: center; padding: 8px; border: 1px solid var(--cp-border); border-radius: var(--r); background: var(--cp-surface); text-align: left; width: 100%; }
+.src:hover { border-color: var(--aft-blue); }
+.src .mini { width: 72px; flex: none; overflow: hidden; border-radius: 2px; }
+.src b { font-size: 14px; display: block; line-height: 1.25; }
+.src small { color: var(--cp-text-muted); font-size: 12px; }
+.answer-foot { margin-top: 10px; font-size: 12px; color: var(--cp-text-soft); }
+@keyframes blink { 50% { opacity: 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.stack-row { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* ---------- Principles ---------- */
+.principles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 4px solid var(--aft-navy); }
+.principle { padding: 28px 28px 8px 0; }
+.principle + .principle { padding-left: 28px; border-left: 1px solid var(--cp-border); }
+.principle .num { font-family: var(--display); font-size: 56px; font-weight: 800; line-height: 1; color: var(--aft-red); margin-bottom: 10px; }
+.principle h3 { font-family: var(--display); text-transform: uppercase; font-size: 22px; margin-bottom: 8px; color: var(--heading); }
+.principle p { margin: 0; color: var(--cp-text-muted); font-size: 15.5px; }
+.photo-strip { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 12px; height: 320px; margin: 0 0 32px; }
+.photo-strip figure { margin: 0; position: relative; border-radius: var(--r); overflow: hidden; background: center / cover; display: flex; align-items: flex-end; }
+.photo-strip figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(7,30,59,.8)); }
+.photo-strip figcaption { position: relative; z-index: 1; margin: 0 16px 16px; padding-left: 10px; border-left: 4px solid var(--aft-red); color: var(--aft-white); font-family: var(--display); font-weight: 700; text-transform: uppercase; letter-spacing: .04em; font-size: 15px; line-height: 1.15; }
+.ph-coach { background-image: var(--ph-coach) !important; }
+.ph-talk { background-image: var(--ph-talk) !important; background-position: center 30% !important; }
+.ph-raise { background-image: var(--ph-raise) !important; }
+@media (max-width: 800px) { .photo-strip { grid-template-columns: 1fr 1fr; height: auto; } .photo-strip figure { aspect-ratio: 4/3; } .photo-strip figure:first-child { grid-column: 1 / -1; aspect-ratio: 16/9; } }
+@media (max-width: 800px) { .principles { grid-template-columns: 1fr; } .principle + .principle { padding-left: 0; border-left: 0; border-top: 1px solid var(--cp-border); } }
+
+/* ---------- Cards & thumbnails ---------- */
+.rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(280px, 300px); gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 18px; margin: 0 -4px; scrollbar-width: thin; scrollbar-color: var(--aft-blue) transparent; }
+.rail > * { scroll-snap-align: start; }
+.grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.card { background: var(--cp-surface); border-radius: var(--r); overflow: hidden; border: 1px solid var(--cp-border); display: flex; flex-direction: column; text-align: left; padding: 0; transition: border-color .15s, box-shadow .15s; width: 100%; }
+.card:hover { border-color: var(--aft-blue); box-shadow: var(--cp-shadow); }
+.card:hover .card-body h3 { color: var(--aft-blue); }
+.thumb-wrap { position: relative; aspect-ratio: 16/9; overflow: hidden; background: var(--aft-blue); }
+.thumb-wrap svg { width: 100%; height: 100%; }
+.thumb-photo { position: absolute; inset: 0; background: center 35% / cover; }
+.thumb-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,45,85,.1) 30%, rgba(11,45,85,.6)); box-shadow: inset 0 -8px 0 var(--aft-red), inset 0 -11px 0 var(--aft-white); }
+.thumb-title { position: absolute; left: 16px; right: 38%; bottom: 22px; font-family: var(--display); text-transform: uppercase; font-weight: 800; font-size: 20px; line-height: 1; color: var(--on-brand); text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; text-shadow: 0 1px 0 rgba(0,0,0,.15); }
+.thumb-badges { position: absolute; top: 12px; left: 12px; right: 12px; display: flex; gap: 6px; justify-content: space-between; }
+.badge { font-family: var(--display); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 3px 8px; border-radius: 2px; background: var(--aft-white); color: var(--aft-navy); white-space: nowrap; }
+.badge.src-sml { background: var(--aft-white); color: var(--aft-red); }
+.badge.src-academy { background: var(--aft-white); color: var(--aft-blue); }
+.card-meta .badge { border: 1px solid var(--cp-border); padding: 1px 6px; }
+.play { position: absolute; right: 14px; bottom: 18px; width: 40px; height: 40px; border-radius: 50%; background: var(--aft-white); color: var(--aft-red); display: grid; place-items: center; opacity: 0; transform: scale(.9); transition: .18s; }
+.card:hover .play { opacity: 1; transform: none; }
+.card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.card-meta { font-size: 13px; color: var(--cp-text-muted); display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.card-body h3 { font-size: 17px; line-height: 1.3; color: var(--heading); transition: color .15s; }
+.card-body p { margin: 0; font-size: 14px; color: var(--cp-text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; }
+.tag { font-size: 12px; padding: 2px 8px; border-radius: 2px; background: var(--cp-surface-soft); color: var(--cp-text-muted); font-weight: 600; }
+.tag.credit { background: var(--aft-red); color: var(--aft-white); }
+
+/* ---------- Learning path ---------- */
+.path { border: 1px solid var(--cp-border); border-radius: var(--r); display: grid; grid-template-columns: 400px 1fr; overflow: hidden; background: var(--cp-surface); }
+.path-form { padding: 32px; background: var(--aft-navy); color: var(--on-brand); }
+.path-form .eyebrow { color: var(--on-brand); }
+.path-form .eyebrow::before { background: var(--aft-red); }
+.path-form h3 { font-family: var(--display); text-transform: uppercase; font-size: 32px; font-weight: 800; margin: 10px 0 8px; line-height: 1; }
+.path-form .muted { color: var(--on-brand-muted); }
+.path-form fieldset { border: 0; padding: 0; margin: 20px 0 0; }
+.path-form legend { font-family: var(--display); text-transform: uppercase; letter-spacing: .06em; font-weight: 700; font-size: 14px; margin-bottom: 8px; color: var(--on-brand-muted); }
+.path-form .chips { margin-top: 0; }
+.path-form .chip { background: transparent; border-color: var(--on-brand-line); color: var(--on-brand); }
+.path-form .chip:hover { border-color: var(--aft-white); color: var(--aft-white); }
+.path-form .chip.active { background: var(--aft-white); border-color: var(--aft-white); color: var(--aft-navy); }
+.path-out { padding: 32px; }
+.steps { display: grid; gap: 14px; }
+.step { display: grid; grid-template-columns: 40px 140px 1fr; gap: 16px; align-items: center; padding: 12px; border: 1px solid var(--cp-border); border-radius: var(--r); background: var(--cp-surface); text-align: left; width: 100%; animation: rise .3s ease both; border-left: 4px solid var(--aft-blue); }
+.step:hover { border-color: var(--aft-red); border-left-color: var(--aft-red); }
+.step .n { font-family: var(--display); font-size: 34px; font-weight: 800; color: var(--aft-red); text-align: center; line-height: 1; }
+.step .mini { overflow: hidden; border-radius: 2px; }
+.step b { display: block; font-size: 15px; line-height: 1.3; color: var(--heading); }
+.step small { color: var(--cp-text-muted); }
+.step .why { display: block; font-size: 13px; color: var(--cp-text-soft); margin-top: 4px; }
+.step .why svg, .eyebrow svg, .answer-head svg { display: inline-block; vertical-align: -1px; flex: none; }
+@media (max-width: 900px) { .path { grid-template-columns: 1fr; } .step { grid-template-columns: 32px 96px 1fr; } }
+
+/* ---------- Events ---------- */
+.two-col { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; }
+@media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
+.event-list { display: grid; gap: 0; border-top: 1px solid var(--cp-border); }
+.event { display: grid; grid-template-columns: 68px 1fr auto; gap: 18px; align-items: center; padding: 16px 4px; border-bottom: 1px solid var(--cp-border); }
+.date-block { text-align: center; border: 1px solid var(--cp-border); border-radius: 2px; overflow: hidden; background: var(--cp-surface); }
+.date-block small { display: block; font-family: var(--display); font-size: 13px; font-weight: 700; letter-spacing: .1em; background: var(--aft-red); color: var(--aft-white); padding: 2px 0; }
+.date-block b { display: block; font-family: var(--display); font-size: 30px; font-weight: 800; line-height: 1.2; color: var(--heading); }
+.event h3 { font-size: 17px; line-height: 1.3; }
+.event h3 button { background: none; border: 0; padding: 0; text-align: left; font-weight: 700; color: var(--heading); }
+.event h3 button:hover { color: var(--aft-blue); text-decoration: underline; }
+.event .card-meta { margin-top: 4px; }
+.event-actions { display: flex; gap: 8px; }
+.event-actions .btn-ghost { padding: 7px 10px; }
+@media (max-width: 640px) { .event { grid-template-columns: 56px 1fr; } .event-actions { grid-column: 1 / -1; } }
+.convening { border-radius: var(--r); overflow: hidden; background: var(--aft-red); color: var(--on-brand); display: flex; flex-direction: column; }
+.convening .thumb-wrap { aspect-ratio: 16/8; }
+.convening-body { padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.convening h3 { font-family: var(--display); text-transform: uppercase; font-size: 36px; font-weight: 800; line-height: 1; }
+.convening p { margin: 0; color: var(--on-brand-muted); font-size: 15px; }
+.convening .eyebrow { color: var(--on-brand); }
+.convening .eyebrow::before { background: var(--aft-white); }
+.convening .btn-onbrand { color: var(--aft-red); }
+
+/* ---------- Share My Lesson ---------- */
+.sml-band { background: var(--aft-blue-tint); position: relative; }
+.sml-band::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: linear-gradient(var(--aft-red) 0 50%, var(--aft-blue) 50% 100%); }
+.sml-mark { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 14px; }
+.sml-mark b { font-family: var(--display); font-weight: 800; font-size: 26px; letter-spacing: -0.01em; color: var(--aft-blue); text-transform: none; }
+.sml-mark b i { font-style: normal; color: var(--aft-red); }
+.sml-mark small { font-size: 13px; color: var(--cp-text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: .08em; }
+.sml-grid { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 20px; }
+.sml-feature { grid-row: span 2; }
+.sml-feature .thumb-wrap { aspect-ratio: auto; flex: 1; min-height: 280px; }
+.sml-feature .thumb-title { font-size: 40px; left: 24px; bottom: 28px; right: 30%; }
+.podcast { display: flex; gap: 16px; align-items: center; padding: 18px 20px; border-radius: var(--r); background: var(--aft-navy); color: var(--on-brand); text-decoration: none; border-left: 6px solid var(--aft-red); }
+.podcast:hover { background: var(--aft-navy-deep); }
+.wave { display: flex; gap: 3px; align-items: center; height: 40px; flex: none; }
+.wave i { width: 4px; height: 100%; background: var(--aft-red); animation: wave 1.2s ease-in-out infinite; }
+.wave i:nth-child(even) { background: var(--aft-white); }
+.wave i:nth-child(2) { animation-delay: .15s; } .wave i:nth-child(3) { animation-delay: .3s; } .wave i:nth-child(4) { animation-delay: .45s; } .wave i:nth-child(5) { animation-delay: .6s; }
+@keyframes wave { 50% { transform: scaleY(.35); } }
+.podcast b { display: block; font-family: var(--display); text-transform: uppercase; letter-spacing: .03em; font-size: 18px; }
+.podcast small { color: var(--on-brand-muted); }
+.sml-side { display: grid; gap: 20px; grid-column: span 2; grid-template-columns: 1fr 1fr; }
+@media (max-width: 900px) { .sml-grid { grid-template-columns: 1fr; } .sml-feature { grid-row: auto; } .sml-side { grid-column: auto; } }
+@media (max-width: 600px) { .sml-side { grid-template-columns: 1fr; } }
+
+/* ---------- Forms & avatars ---------- */
+.avatar { width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; font-family: var(--display); font-weight: 800; font-size: 16px; color: var(--on-brand); background: var(--aft-blue); }
+.avatar.alt { background: var(--aft-red); }
+.field { width: 100%; font: inherit; color: var(--cp-text); background: var(--cp-bg-elevated); border: 1px solid var(--cp-border); border-radius: var(--r); padding: 10px 12px; }
+.field:focus { outline: 2px solid var(--aft-blue); outline-offset: -1px; }
+
+/* ---------- Trust & partners ---------- */
+.trust { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.trust-card { padding: 28px; border-radius: var(--r); background: var(--cp-surface); border: 1px solid var(--cp-border); border-top: 4px solid var(--aft-blue); display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.trust-card h3 { font-family: var(--display); text-transform: uppercase; font-size: 26px; font-weight: 800; color: var(--heading); }
+.trust-card p { margin: 0; color: var(--cp-text-muted); }
+.trust-card ul { margin: 0; padding-left: 18px; color: var(--cp-text-muted); }
+.trust-ico { width: 48px; height: 48px; border-radius: 50%; background: var(--aft-blue); color: var(--aft-white); display: grid; place-items: center; flex: none; }
+.partners-label { font-family: var(--display); text-transform: uppercase; letter-spacing: .1em; font-weight: 700; font-size: 14px; color: var(--cp-text-muted); margin: 44px 0 14px; text-align: center; }
+.partners { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border: 1px solid var(--cp-border); border-radius: var(--r); overflow: hidden; background: var(--aft-white); }
+.partner { padding: 22px 16px; display: flex; align-items: center; justify-content: center; min-height: 104px; }
+.partner + .partner { border-left: 1px solid #e3e8ef; }
+.partner img { max-height: 46px; max-width: 150px; width: auto; height: auto; object-fit: contain; }
+.partner img.tall { max-height: 60px; }
+@media (max-width: 900px) { .trust { grid-template-columns: 1fr; } .partners { grid-template-columns: repeat(2, 1fr); } }
+
+.cta-band { background: var(--aft-red); color: var(--on-brand); border-radius: var(--r); padding: 40px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 32px; align-items: center; }
+.cta-band h2 { font-family: var(--display); text-transform: uppercase; font-weight: 800; font-size: clamp(28px, 3vw, 40px); line-height: 1; }
+.cta-band p { color: var(--on-brand-muted); margin: 10px 0 0; }
+.cta-form { display: flex; gap: 8px; }
+.cta-form input { flex: 1; min-width: 0; border-radius: var(--r); border: 2px solid var(--aft-white); background: var(--aft-white); color: #13243b; padding: 11px 14px; font: inherit; }
+.cta-form .btn-onbrand { background: var(--aft-navy); color: var(--aft-white); }
+.cta-form .btn-onbrand:hover { background: var(--aft-navy-deep); }
+@media (max-width: 800px) { .cta-band { grid-template-columns: 1fr; } }
+details.state { border-bottom: 1px solid var(--cp-border); padding: 14px 0; }
+details.state summary { cursor: pointer; font-family: var(--display); text-transform: uppercase; letter-spacing: .04em; font-size: 18px; font-weight: 700; list-style: none; display: flex; justify-content: space-between; color: var(--heading); }
+details.state summary::-webkit-details-marker { display: none; }
+details.state summary::after { content: "+"; color: var(--aft-red); font-size: 24px; line-height: 1; }
+details.state[open] summary::after { content: "\2212"; }
+details.state p { margin: 8px 0 0; color: var(--cp-text-muted); font-size: 15px; }
+
+/* ---------- Inner pages ---------- */
+.page-hero { background: var(--aft-blue); color: var(--on-brand); padding: 56px 0 52px; position: relative; overflow: hidden; }
+.page-hero::before { content: ""; position: absolute; inset: 0 0 0 auto; width: 52%; background: var(--ph, none) center 40% / cover; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.55) 35%, #000 70%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.55) 35%, #000 70%); }
+.page-hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px; background: var(--aft-red); }
+#page-learn .page-hero { --ph: var(--ph-coach); }
+#page-events .page-hero { --ph: var(--ph-room); }
+#page-pd .page-hero { --ph: var(--ph-hands); }
+#page-guardrails .page-hero { --ph: var(--ph-talk); }
+@media (max-width: 760px) { .page-hero::before { width: 100%; opacity: .22; } }
+.page-hero .wrap { position: relative; }
+.page-hero h1 { font-family: var(--display); text-transform: uppercase; font-size: clamp(40px, 5vw, 68px); font-weight: 800; line-height: .98; margin-top: 12px; max-width: 820px; }
+.page-hero p { color: var(--on-brand-muted); max-width: 680px; font-size: 18px; margin: 14px 0 0; }
+.page-hero .eyebrow { color: var(--on-brand); }
+.page-hero .eyebrow::before { background: var(--aft-red); }
+@media (max-width: 960px) { .page-hero::before { display: none; } }
+.lib { display: grid; grid-template-columns: 240px 1fr; gap: 36px; padding: 40px 0 80px; }
+.filters { position: sticky; top: 108px; align-self: start; display: grid; gap: 24px; }
+.filters h4 { font-family: var(--display); font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: var(--heading); margin-bottom: 8px; padding-bottom: 6px; border-bottom: 2px solid var(--aft-red); }
+.filters label { display: flex; gap: 8px; align-items: center; font-size: 15px; padding: 3px 0; cursor: pointer; }
+.filters input[type=checkbox] { accent-color: var(--aft-blue); width: 16px; height: 16px; }
+.filters .count { margin-left: auto; font-size: 12px; color: var(--cp-text-soft); }
+.lib-top { display: flex; gap: 12px; align-items: center; margin-bottom: 20px; flex-wrap: wrap; }
+.lib-top .field { flex: 1; min-width: 220px; background: var(--cp-surface); font-size: 16px; padding: 12px 14px; }
+.result-count { color: var(--cp-text-muted); font-size: 14px; }
+.empty { padding: 48px; text-align: center; border: 1px dashed var(--cp-border-strong); border-radius: var(--r); color: var(--cp-text-muted); }
+@media (max-width: 860px) { .lib { grid-template-columns: 1fr; } .filters { position: static; grid-template-columns: repeat(2, 1fr); } }
+
+.about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; }
+.about-grid p { color: var(--cp-text-muted); font-size: 17px; }
+.why-list { display: grid; gap: 12px; }
+.why-item { display: flex; gap: 16px; padding: 18px; border-radius: var(--r); background: var(--cp-surface); border: 1px solid var(--cp-border); border-left: 4px solid var(--aft-red); }
+.why-item .trust-ico { width: 40px; height: 40px; }
+.why-item b { font-family: var(--display); text-transform: uppercase; font-size: 18px; color: var(--heading); }
+.why-item p { margin: 2px 0 0; font-size: 15px; }
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
+.person { padding: 20px; border-radius: var(--r); background: var(--cp-surface); border: 1px solid var(--cp-border); border-top: 4px solid var(--aft-blue); display: flex; gap: 14px; align-items: center; }
+.person .avatar { width: 56px; height: 56px; font-size: 20px; flex: none; box-shadow: 0 0 0 3px var(--cp-surface), 0 0 0 5px var(--aft-red); }
+.person b { display: block; color: var(--heading); }
+.person small { color: var(--cp-text-muted); }
+.doc-list { display: grid; gap: 8px; width: 100%; }
+.doc { display: flex; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--cp-border); border-radius: var(--r); text-decoration: none; background: var(--cp-surface); }
+.doc:hover { border-color: var(--aft-blue); }
+.doc .ext { font-family: var(--display); font-size: 12px; font-weight: 800; color: var(--aft-white); background: var(--aft-red); padding: 2px 6px; border-radius: 2px; }
+.doc span { flex: 1; font-weight: 600; }
+@media (max-width: 900px) { .about-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Overlays ---------- */
+.scrim { position: fixed; inset: 0; background: rgba(7, 30, 59, .55); z-index: 80; display: none; }
+.scrim.show { display: block; animation: fade .2s; }
+@keyframes fade { from { opacity: 0; } }
+.modal { position: fixed; z-index: 90; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(860px, 100% - 32px); max-height: calc(100vh - 48px); overflow: auto; background: var(--cp-surface); border-radius: var(--r); box-shadow: var(--cp-shadow); display: none; }
+.modal.show { display: block; animation: fade .22s ease; }
+.modal .thumb-wrap { aspect-ratio: 21/8; }
+.modal .thumb-title { font-size: clamp(28px, 3.6vw, 42px); left: 28px; bottom: 26px; right: 34%; }
+.modal .thumb-badges { right: 64px; top: 16px; left: 16px; }
+.modal-body { padding: 26px 28px 28px; display: grid; grid-template-columns: 1fr 250px; gap: 28px; }
+.modal-body h2 { color: var(--heading); }
+.modal-body h4 { font-family: var(--display); font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--heading); margin: 20px 0 8px; }
+.modal-body ul { margin: 0; padding-left: 18px; }
+.modal-side { display: grid; gap: 10px; align-content: start; }
+.modal-side .btn { justify-content: center; }
+.ai-sum { border: 1px solid var(--cp-border); border-left: 4px solid var(--aft-blue); border-radius: var(--r); padding: 12px 14px; background: var(--cp-bg-elevated); margin-top: 16px; }
+.close-btn { position: absolute; top: 12px; right: 12px; z-index: 2; background: var(--aft-white); color: #0b2d55; border: 0; width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; }
+@media (max-width: 700px) { .modal-body { grid-template-columns: 1fr; } }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(460px, 100%); background: var(--cp-surface); z-index: 90; box-shadow: var(--cp-shadow); transform: translateX(105%); transition: transform .25s ease; display: flex; flex-direction: column; }
+.drawer.show { transform: none; }
+.drawer-head { padding: 18px 20px; background: var(--aft-blue); color: var(--on-brand); display: flex; align-items: center; gap: 10px; border-bottom: 4px solid var(--aft-red); }
+.drawer-head .spark { color: var(--on-brand); }
+.drawer-head b { font-family: var(--display); text-transform: uppercase; letter-spacing: .04em; font-size: 20px; }
+.drawer-head .close-btn { position: static; margin-left: auto; }
+.drawer-log { flex: 1; overflow: auto; padding: 20px; display: grid; gap: 14px; align-content: start; }
+.msg-user { justify-self: end; background: var(--aft-blue); color: var(--aft-white); padding: 10px 14px; border-radius: var(--r); max-width: 85%; }
+.msg-ai { background: var(--cp-bg-elevated); border: 1px solid var(--cp-border); border-left: 4px solid var(--aft-red); padding: 14px; border-radius: var(--r); }
+.drawer-foot { padding: 14px 16px; border-top: 1px solid var(--cp-border); }
+.drawer-foot .ask-box { box-shadow: none; border: 1px solid var(--cp-border); max-width: none; }
+.drawer .chip { font-size: 12px; }
+
+/* ---------- Footer ---------- */
+footer.site { background: var(--aft-navy); color: var(--on-brand-muted); padding: 0 0 32px; }
+footer.site .flag { margin-bottom: 56px; }
+.foot-grid { display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 32px; }
+footer.site .brand { display: inline-flex; background: #ffffff; padding: 10px 16px 10px 6px; border-radius: var(--r); }
+footer.site .logo { filter: none; height: 60px; margin: 0; }
+footer.site h4 { color: var(--on-brand); font-family: var(--display); text-transform: uppercase; letter-spacing: .08em; font-size: 15px; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 2px solid var(--aft-red); display: inline-block; }
+footer.site a { display: block; text-decoration: none; padding: 3px 0; font-size: 14px; }
+footer.site a:hover { color: var(--on-brand); text-decoration: underline; }
+.foot-bottom { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--on-brand-line); font-size: 13px; display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+.foot-bottom img { height: 40px; background: #ffffff; padding: 4px 8px; border-radius: var(--r); }
+.proto-flag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 2px; border: 1px dashed var(--on-brand-muted); }
+@media (max-width: 800px) { .foot-grid { grid-template-columns: 1fr 1fr; } }
+.page { display: none; }
+.page.active { display: block; animation: fade .25s; }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(calc(100% + 40px)); visibility: hidden; background: var(--aft-navy); color: var(--aft-white); border-left: 4px solid var(--aft-red); padding: 10px 16px; border-radius: var(--r); font-size: 14px; z-index: 100; transition: transform .25s; }
+.toast.show { transform: translateX(-50%); visibility: visible; }
+
+/* ================= WIREFRAME OVERRIDES ================= */
+/* Neutral grayscale, single sans-serif, no brand imagery: layout and content only. */
+html { filter: grayscale(1); }
+:root {
+  --cp-bg: #ffffff;
+  --cp-bg-elevated: #f4f4f4;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f1f1f1;
+  --cp-border: #cfcfcf;
+  --cp-border-strong: #8f8f8f;
+  --cp-text: #222222;
+  --cp-text-muted: #616161;
+  --cp-text-soft: #707070;
+  --cp-accent: #2b2b2b;
+  --cp-accent-hover: #000000;
+  --cp-accent-soft: rgba(0, 0, 0, 0.05);
+  --cp-link: #2b2b2b;
+  --cp-success: #4a4a4a;
+  --cp-danger: #2b2b2b;
+  --cp-warning: #7a7a7a;
+  --cp-shadow: none;
+  --cp-highlight: rgba(0, 0, 0, 0.08);
+  --aft-blue: #5c5c5c;
+  --aft-blue-dark: #474747;
+  --aft-navy: #3d3d3d;
+  --aft-navy-deep: #2e2e2e;
+  --aft-red: #2b2b2b;
+  --aft-red-dark: #111111;
+  --aft-gray: #707070;
+  --aft-blue-tint: #f1f1f1;
+  --heading: #222222;
+  --card-shadow: 0 0 0 1px #cfcfcf;
+  --display: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+body, body * { text-transform: none !important; letter-spacing: normal !important; text-shadow: none !important; }
+.hero h1 { font-weight: 700; line-height: 1.05; }
+h2.section-title, .hvc-tile b, .door h3, .principle h3, .path-form h3, .thumb-title { font-weight: 700; }
+a { text-decoration-color: #9a9a9a; }
+
+/* Image placeholders: gray X-boxes (photo vars are swapped at build time) */
+.hero { background: linear-gradient(90deg, rgba(80,80,80,.96) 0%, rgba(80,80,80,.88) 40%, rgba(80,80,80,.35) 80%), var(--ph-hero) center / cover; }
+.photo-strip figure::after { background: none; }
+.photo-strip figcaption { color: #222; border-left-color: #222; background: rgba(255,255,255,.85); padding: 4px 8px; }
+.thumb-photo::after { background: none; box-shadow: inset 0 -4px 0 #9a9a9a; }
+.thumb-title { color: #222 !important; line-height: 1.2; }
+h1, h2, h3 { font-weight: 700 !important; }
+.page-hero::before { -webkit-mask-image: none; mask-image: none; opacity: .35; }
+.flag, .sml-band::before { background: #bdbdbd; }
+.scrim { background: rgba(0, 0, 0, .45); }
+.close-btn { color: #222; }
+header.site .brand img, footer.site .brand img, .foot-bottom img, .partner img { opacity: .9; }
+
+/* Wireframe banner */
+.wf-banner { background: #222; color: #fff; font: 600 13px/1.4 "Segoe UI", Arial, sans-serif; text-align: center; padding: 8px 16px; }
+.wf-banner b { background: #fff; color: #222; padding: 1px 7px; border-radius: 3px; margin-right: 8px; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="wf-banner"><b>WIREFRAME</b>Layout and content structure only &mdash; colors, photos, logos and typography are placeholders.</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H10l-4.5 4v-4H4z"/><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M10 8.8a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4"/><circle cx="12" cy="13.9" r="1" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M7 3v4M17 3v4M4 9h16M5 5h14a1 1 0 011 1v13a1 1 0 01-1 1H5a1 1 0 01-1-1V6a1 1 0 011-1z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M6 11h12v9H6zM8 11V8a4 4 0 018 0v3"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M16 20v-1a4 4 0 00-4-4H7a4 4 0 00-4 4v1M9.5 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM21 20v-1a4 4 0 00-3-3.9M15.5 4.1a3.5 3.5 0 010 6.8"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M8.5 14L7 22l5-3 5 3-1.5-8"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 11c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path fill="currentColor" d="M3 20l18-8L3 4v6l12 2-12 2z"/></symbol>
+</svg>
+
+<div class="announce" role="region" aria-label="Announcement">
+  <strong>The Academy Convening</strong> &middot; New York City &middot; Jan 21&ndash;23, 2027 &nbsp; <a href="#/events">Save your spot &rarr;</a>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="#/" aria-label="National Academy for AI Instruction home">
+      <img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMTg5Jz48cmVjdCB4PScyJyB5PScyJyB3aWR0aD0nNzk2JyBoZWlnaHQ9JzE4NScgZmlsbD0nI2VmZWZlZicgc3Ryb2tlPScjOGY4ZjhmJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzEyIDgnLz48dGV4dCB4PSc0MDAnIHk9Jzk0LjUnIGRvbWluYW50LWJhc2VsaW5lPSdjZW50cmFsJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nU2Vnb2UgVUksQXJpYWwsc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzcwMCcgZm9udC1zaXplPSc2OCcgZmlsbD0nIzZhNmE2YSc+QUNBREVNWSBMT0dPPC90ZXh0Pjwvc3ZnPg==" alt="AFT National Academy for AI Instruction">
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#/learn" data-route="learn">Learn</a>
+      <a href="#/events" data-route="events">Live &amp; In-person</a>
+      <a href="#/pd" data-route="pd">PD Credit</a>
+      <a href="#/guardrails" data-route="guardrails">Guardrails &amp; Privacy</a>
+    </nav>
+    <div class="nav-right">
+      <button class="ask-trigger" data-open-ask aria-label="Ask the Academy">
+        <svg width="16" height="16" class="spark"><use href="#i-spark"/></svg><span class="lbl">Ask the Academy&hellip;</span><kbd>/</kbd>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#/learn">Start learning</a>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg width="18" height="18"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HOME ============ -->
+<section class="page" id="page-home" data-page="home">
+  <div class="hero"><div class="wrap hvc-inner">
+    <span class="eyebrow">Free for every AFT member</span>
+    <h1>AI instruction, <em>by teachers</em>, for teachers.</h1>
+    <p class="hero-sub">Practical, classroom-tested AI training from the National Academy for AI Instruction &mdash; built from the ground up by the educators who use it.</p>
+  </div></div>
+  <div class="hvc-bar-wrap"><div class="wrap"><div class="hvc-bar">
+    <button class="hvc-tile" data-scroll="starters"><span class="hvc-ico"><svg width="22" height="22"><use href="#i-play"/></svg></span><span class="hvc-k">Start now</span><b>Take a free course</b><small>Begin with AI Essentials &mdash; 60 min, 1 PD hr</small><span class="hvc-go"><svg width="18" height="18"><use href="#i-arrow"/></svg></span></button>
+    <a class="hvc-tile" href="#/events"><span class="hvc-ico"><svg width="22" height="22"><use href="#i-cal"/></svg></span><span class="hvc-k">Learn live</span><b>Join a live session</b><small id="hvcNext">Webinars &amp; in-person trainings</small><span class="hvc-go"><svg width="18" height="18"><use href="#i-arrow"/></svg></span></a>
+    <button class="hvc-tile" data-scroll="path"><span class="hvc-ico"><svg width="22" height="22"><use href="#i-spark"/></svg></span><span class="hvc-k">Not sure?</span><b>Build my path</b><small>3 quick questions, 3 picks for you</small><span class="hvc-go"><svg width="18" height="18"><use href="#i-arrow"/></svg></span></button>
+  </div></div></div>
+
+  <div class="section starters" id="starters"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Start now</div><h2 class="section-title">Two free courses to begin.</h2></div><a class="link-arrow" href="#/learn" data-lib-src="academy">Browse all Academy sessions <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    <div class="doors">
+      <button class="door" data-open="essentials"><span class="door-brand">Course 1 &middot; Start here</span><h3>AI Essentials for Educators</h3><p>What AI is, how it works, AFT&rsquo;s guardrails, and your first prompts &mdash; in one hour.</p><span class="door-meta">60 min &middot; On demand &middot; 1 PD hr</span><span class="door-go">Start the course <svg width="16" height="16"><use href="#i-arrow"/></svg></span></button>
+      <button class="door" data-open="msft-skills"><span class="door-brand">Course 2 &middot; Build skills</span><h3>AI Skills for Educators</h3><p>Self-paced modules on AI fundamentals and Copilot for education from lead partner Microsoft.</p><span class="door-meta">Self-paced &middot; Earn badges</span><span class="door-go">Start the course <svg width="16" height="16"><use href="#i-arrow"/></svg></span></button>
+    </div>
+  </div></div>
+
+  <div class="section" id="path"><div class="wrap">
+    <div class="path">
+      <div class="path-form" role="group" aria-labelledby="pathTitle">
+        <span class="eyebrow">Your path &middot; curious to confident</span>
+        <h3 id="pathTitle">Build your learning path</h3>
+        <p class="muted">Tell us about you &mdash; we&rsquo;ll line up three sessions.</p>
+        <fieldset><legend>I teach</legend><div class="chips" data-group="role"></div></fieldset>
+        <fieldset><legend>AI comfort</legend><div class="chips" data-group="level"></div></fieldset>
+        <fieldset><legend>Help with</legend><div class="chips" data-group="focus"></div></fieldset>
+      </div>
+      <div class="path-out"><div class="steps" id="pathSteps"></div><a class="link-arrow" href="#/learn" style="margin-top:18px">Browse the full library <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    </div>
+  </div></div>
+
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Teacher to teacher</div><h2 class="section-title">Built from the ground up, not handed down.</h2></div></div>
+        <div class="photo-strip">
+          <figure class="ph-coach"><figcaption>Hands-on coaching<br>from fellow educators</figcaption></figure>
+          <figure class="ph-talk"><figcaption>Teachers leading<br>the conversation</figcaption></figure>
+          <figure class="ph-raise"><figcaption>Learning together,<br>in person</figcaption></figure>
+        </div>
+    <div class="principles">
+      <div class="principle"><div class="num">1</div><h3>Educators shape AI</h3><p>Our trainers are classroom teachers and union members. Every session starts from real instructional problems &mdash; not a vendor roadmap.</p></div>
+      <div class="principle"><div class="num">2</div><h3>Guardrails first</h3><p>Every lesson is aligned to AFT&rsquo;s Commonsense Guardrails: protect student privacy, keep humans in the loop, and preserve the productive struggle.</p></div>
+      <div class="principle"><div class="num">3</div><h3>Free, for everyone</h3><p>On-demand, live, and in-person learning for all AFT members &mdash; starting with K&ndash;12 and growing with you, with PD credit where available.</p></div>
+    </div>
+  </div></div>
+
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">On-demand library</div><h2 class="section-title">Watch anytime. Teach tomorrow.</h2><p>Recorded Academy sessions and Share My Lesson webinars, ready when you are.</p></div>
+      <a class="link-arrow" href="#/learn">Browse the full library <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rail" id="homeRail"></div>
+  </div></div>
+
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head">
+      <div><div class="eyebrow">Live &amp; in-person</div><h2 class="section-title">Learn together, in real time.</h2><p>Interactive webinars with Academy trainers and in-person workshops with your affiliate.</p></div>
+      <a class="link-arrow" href="#/events">See all events <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="two-col"><div class="event-list" id="homeEvents"></div><div id="homeConvening"></div></div>
+  </div></div>
+
+  <div class="section sml-band"><div class="wrap">
+    <div class="section-head">
+      <div><div class="sml-mark"><b>Share My <i>Lesson</i></b><small>An AFT resource &middot; Free lesson plans &amp; teacher resources</small></div><div class="eyebrow">Featured AI resources</div><h2 class="section-title">Lessons, podcasts &amp; collections from AFT&rsquo;s Share My Lesson.</h2><p>Free, educator-created resources from AFT&rsquo;s Share My Lesson &mdash; including the AI Educator Brain series with EdBrAIn.</p></div>
+      <a class="link-arrow" href="https://sharemylesson.com/ai" target="_blank" rel="noopener">Visit Share My Lesson <svg width="16" height="16"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="sml-grid" id="smlGrid"></div>
+  </div></div>
+
+  <div class="section"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Trust &amp; safety</div><h2 class="section-title">Union-led. Privacy-first.</h2></div><a class="link-arrow" href="#/guardrails">Guardrails &amp; privacy <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    <div class="trust">
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-shield"/></svg></div><h3>Commonsense Guardrails</h3><p>AFT&rsquo;s principles for using AI and technology in schools &mdash; the foundation of every Academy lesson.</p><div class="stack-row"><a class="btn btn-ghost btn-sm" href="https://aiinstruction.org/sites/default/files/media/documents/2025/Commonsense_Guardrails_AI_0604.pdf" target="_blank" rel="noopener">Read the guardrails (PDF)</a><a class="btn btn-ghost btn-sm" href="https://sharemylesson.com/teaching-resource/commonsense-guardrails-technology-schools" target="_blank" rel="noopener">Classroom handout</a></div></div>
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-lock"/></svg></div><h3>Joint privacy agreement</h3><p>AFT and its technology partners have a joint agreement on protecting educator and student data &mdash; published here in plain language.</p>      <div class="stack-row"><a class="btn btn-ghost btn-sm" href="#/guardrails">What the agreement covers</a></div></div>
+    </div>
+    <div class="partners-label">Founded by AFT &amp; UFT with our partners</div>
+    <div class="partners" id="partners"></div>
+  </div></div>
+
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="cta-band">
+      <div><h2>Get the monthly Academy newsletter.</h2><p>New sessions, lesson spotlights, and stories from classrooms &mdash; once a month, no spam.</p></div>
+      <form class="cta-form" data-toast="You&rsquo;re subscribed (prototype)."><input type="email" placeholder="you@school.org" aria-label="Email address" required><button class="btn btn-onbrand" type="submit">Subscribe</button></form>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ LEARN ============ -->
+<section class="page" id="page-learn" data-page="learn">
+  <div class="page-hero"><div class="wrap"><div class="eyebrow">The library</div><h1>Learn AI, your way.</h1><p>Every Academy session and Share My Lesson resource in one place. Filter by format, subject, and grade &mdash; or just ask.</p></div></div>
+  <div class="wrap lib">
+    <aside class="filters" id="filters" aria-label="Filters"></aside>
+    <div>
+      <div class="lib-top"><input class="field" id="libSearch" type="search" placeholder="Search lessons, topics, tools&hellip;" aria-label="Search library"><span class="result-count" id="libCount"></span><button class="btn btn-ghost btn-sm" data-open-ask><svg width="14" height="14" class="spark"><use href="#i-spark"/></svg> Ask instead</button></div>
+      <div class="grid-cards" id="libGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="page" id="page-events" data-page="events">
+  <div class="page-hero"><div class="wrap"><div class="eyebrow">Live &amp; in-person</div><h1>Learn together.</h1><p>Live webinars are interactive and recorded for the on-demand library. In-person trainings are hosted at UFT headquarters in New York City or with state and local affiliates.</p></div></div>
+  <div class="section"><div class="wrap">
+    <div class="two-col">
+      <div><div class="eyebrow" style="margin-bottom:12px">Upcoming live webinars (ET)</div><div class="event-list" id="eventsList"></div></div>
+      <div id="eventsConvening"></div>
+    </div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="two-col">
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-award"/></svg></div><h3>Earn PD credit</h3><p>Most live webinars are eligible for 1&ndash;1.5 hours of professional development credit. See how it works in your state.</p><a class="btn btn-ghost" href="#/pd">PD credit details</a></div>
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-users"/></svg></div><h3>Bring the Academy to your local</h3><p>Affiliates can request an in-person, hands-on training led by Academy national trainers. Training is free; travel is not covered.</p><a class="btn btn-primary" href="#" data-toast="Training request form goes to the Academy team (prototype).">Request a training</a></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ============ PD CREDIT ============ -->
+<section class="page" id="page-pd" data-page="pd">
+  <div class="page-hero"><div class="wrap"><div class="eyebrow">Professional development</div><h1>Earn PD credit for what you learn.</h1><p>Academy webinars and many Share My Lesson sessions count toward your professional development hours &mdash; free for every AFT member.</p></div></div>
+  <div class="section"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">How it works</div><h2 class="section-title">Three steps to your certificate.</h2></div></div>
+    <div class="principles">
+      <div class="principle"><div class="num">1</div><h3>Attend a session</h3><p>Join a live webinar, or watch a credit-eligible recording from the on-demand library.</p></div>
+      <div class="principle"><div class="num">2</div><h3>Complete the evaluation</h3><p>A short reflection after the session confirms your attendance and helps trainers improve.</p></div>
+      <div class="principle"><div class="num">3</div><h3>Download your certificate</h3><p>Certificates show hours earned and can be submitted to your district or state for credit.</p></div>
+    </div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="two-col">
+      <div><div class="eyebrow">Credit by state</div><h2 class="section-title" style="margin-bottom:12px">Requirements vary by state.</h2>
+        <details class="state" open><summary>Illinois</summary><p>Credit through ISBE as an approved provider in partnership with the Illinois Federation of Teachers.</p></details>
+        <details class="state"><summary>New York</summary><p>CTLE credit available for live attendance; certificates issued after the session evaluation.</p></details>
+        <details class="state"><summary>Texas</summary><p>CPE hours through a TEA-registered provider.</p></details>
+        <details class="state"><summary>Indiana &amp; Pennsylvania</summary><p>Certificates of attendance accepted toward local PD requirements in many districts.</p></details>
+        <p class="muted" style="font-size:13px">Prototype summary &mdash; confirm state details with AFT before launch.</p>
+      </div>
+      <div style="display:grid;gap:20px;align-content:start">
+        <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-award"/></svg></div><h3>Your certificates</h3><p>Sign in to see the sessions you&rsquo;ve attended and download certificates anytime.</p><a class="btn btn-primary" href="#" data-toast="Member certificate dashboard (prototype).">View my certificates</a></div>
+        <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-spark"/></svg></div><h3>Questions about credit?</h3><p>Ask the Academy guide, or check with your local or state affiliate about what counts in your district.</p><button class="btn btn-ghost" data-open-ask>Ask the Academy</button></div>
+      </div>
+    </div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Live &middot; credit-eligible</div><h2 class="section-title">Upcoming sessions that earn credit.</h2></div><a class="link-arrow" href="#/events">All live &amp; in-person <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    <div class="event-list" id="pdLive"></div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">On demand &middot; credit-eligible</div><h2 class="section-title">Earn credit on your schedule.</h2></div><a class="link-arrow" href="#/learn">Browse the library <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    <div class="grid-cards" id="pdOnDemand"></div>
+  </div></div>
+</section>
+
+<!-- ============ GUARDRAILS & PRIVACY ============ -->
+<section class="page" id="page-guardrails" data-page="guardrails">
+  <div class="page-hero"><div class="wrap"><div class="eyebrow">Guardrails &amp; privacy</div><h1>Union-led. Privacy-first.</h1><p>Every Academy lesson is built on AFT&rsquo;s Commonsense Guardrails, and every Academy partnership is governed by a joint privacy agreement that protects educator and student data.</p></div></div>
+  <div class="section"><div class="wrap">
+    <div class="trust">
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-shield"/></svg></div><div class="eyebrow">AFT policy</div><h3>Commonsense Guardrails</h3><p>AFT&rsquo;s principles for using AI and advanced technology in schools &mdash; the foundation of every Academy lesson.</p>
+        <ul><li>Human judgment stays central &mdash; AI supports educators, never replaces them.</li><li>Protect student and educator privacy and data.</li><li>Preserve the productive struggle that drives real learning.</li><li>Educators have a seat at the table on technology decisions.</li></ul>
+        <div class="stack-row"><a class="btn btn-primary btn-sm" href="https://aiinstruction.org/sites/default/files/media/documents/2025/Commonsense_Guardrails_AI_0604.pdf" target="_blank" rel="noopener">Read the guardrails (PDF)</a><a class="btn btn-ghost btn-sm" href="https://sharemylesson.com/teaching-resource/commonsense-guardrails-technology-schools" target="_blank" rel="noopener">Classroom handout</a></div></div>
+      <div class="trust-card"><div class="trust-ico"><svg width="22" height="22"><use href="#i-lock"/></svg></div><div class="eyebrow">Partner agreement</div><h3>Joint privacy agreement</h3><p>A single agreement governs data use across all Academy partnerships &mdash; published here in plain language for members.</p>
+        <ul><li>Applies to every Academy technology partner.</li><li>Sets out how educator and student data may be used.</li><li>Plain-language summary for members, with the full text.</li></ul>
+        <div class="stack-row"><a class="btn btn-primary btn-sm" href="#" data-toast="Agreement document pending from AFT (prototype).">Read the agreement</a><a class="btn btn-ghost btn-sm" href="#" data-toast="Plain-language summary pending from AFT (prototype).">Plain-language summary</a></div>
+        <p class="muted" style="font-size:13px">Summary points are placeholders until AFT supplies the agreement.</p></div>
+    </div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="section-head"><div><div class="eyebrow">Put it into practice</div><h2 class="section-title">Lessons on using AI responsibly.</h2></div><a class="link-arrow" href="#/learn">Browse the library <svg width="16" height="16"><use href="#i-arrow"/></svg></a></div>
+    <div class="grid-cards" id="trustLessons"></div>
+  </div></div>
+  <div class="section" style="padding-top:0"><div class="wrap">
+    <div class="partners-label">The agreement covers our founding partners</div>
+    <div class="partners" id="trustPartners"></div>
+  </div></div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="flag"></div>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><a class="brand" href="#/"><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMTg5Jz48cmVjdCB4PScyJyB5PScyJyB3aWR0aD0nNzk2JyBoZWlnaHQ9JzE4NScgZmlsbD0nI2VmZWZlZicgc3Ryb2tlPScjOGY4ZjhmJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzEyIDgnLz48dGV4dCB4PSc0MDAnIHk9Jzk0LjUnIGRvbWluYW50LWJhc2VsaW5lPSdjZW50cmFsJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nU2Vnb2UgVUksQXJpYWwsc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzcwMCcgZm9udC1zaXplPSc2OCcgZmlsbD0nIzZhNmE2YSc+QUNBREVNWSBMT0dPPC90ZXh0Pjwvc3ZnPg==" alt="AFT National Academy for AI Instruction"></a><p style="font-size:14px;margin-top:16px;max-width:340px">Free AI training and curriculum for AFT members &mdash; by teachers, for teachers.</p></div>
+      <div><h4>Learn</h4><a href="#/learn">On-demand library</a><a href="#/events">Live webinars</a><a href="#/events">In-person trainings</a><a href="#/pd">PD credit</a><a href="https://sharemylesson.com/ai" target="_blank" rel="noopener">Share My Lesson</a></div>
+      <div><h4>Connect</h4><a href="https://edbrain.transistor.fm/" target="_blank" rel="noopener">AI Educator Brain podcast</a><a href="#" data-toast="Training request form goes to the Academy team (prototype).">Request a training</a></div>
+      <div><h4>Resources</h4><a href="#/guardrails">Guardrails &amp; privacy</a><a href="https://aiinstruction.org/sites/default/files/media/documents/2025/Commonsense_Guardrails_AI_0604.pdf" target="_blank" rel="noopener">Commonsense Guardrails (PDF)</a><a href="https://aiinstruction.org/sites/default/files/media/documents/2026/national_academy_for_ai_instruction_newsletter_10.26.pdf" target="_blank" rel="noopener">Newsletter</a></div>
+    </div>
+    <div class="foot-bottom"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTYgODAnPjxyZWN0IHg9JzInIHk9JzInIHdpZHRoPScxOTInIGhlaWdodD0nNzYnIGZpbGw9JyNlZmVmZWYnIHN0cm9rZT0nIzhmOGY4Zicgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PScxMiA4Jy8+PHRleHQgeD0nOTgnIHk9JzQwJyBkb21pbmFudC1iYXNlbGluZT0nY2VudHJhbCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1NlZ29lIFVJLEFyaWFsLHNhbnMtc2VyaWYnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nMjknIGZpbGw9JyM2YTZhNmEnPkFGVCBMT0dPPC90ZXh0Pjwvc3ZnPg==" alt="AFT"><span>&copy; 2026 American Federation of Teachers, AFL-CIO</span><span class="proto-flag">Design prototype &middot; sample content flagged</span></div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></div>
+<aside class="drawer" id="drawer" aria-label="Ask the Academy">
+  <div class="drawer-head"><svg width="20" height="20" class="spark"><use href="#i-spark"/></svg><b>Ask the Academy</b><button class="close-btn" data-close aria-label="Close"><svg width="16" height="16"><use href="#i-close"/></svg></button></div>
+  <div class="drawer-log" id="drawerLog" aria-live="polite"></div>
+  <div class="drawer-foot"><form class="ask-box" id="drawerAsk"><input id="drawerInput" placeholder="Ask about a lesson, tool, or topic&hellip;" aria-label="Ask"><button class="btn btn-primary btn-sm" type="submit"><svg width="14" height="14"><use href="#i-send"/></svg></button></form></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const SML = "https://sharemylesson.com";
+const DATA = [
+  // ---- Upcoming live (Academy) ----
+  { id: "math-scaffold", title: "Plan the Support, Preserve the Struggle: Using AI to Scaffold Mathematical Thinking", src: "academy", format: "live", date: "2026-12-03", time: "6:00–7:00 PM ET", start: "20261203T230000Z", end: "20261204T000000Z", subject: "Math", grades: ["6–8", "9–12"], motif: "math", credit: "1 PD hr",
+    desc: "Use AI to plan scaffolds that support students without doing the thinking for them — so the productive struggle stays with the learner.",
+    takeaways: ["Prompt AI for tiered hints, not answers", "Map scaffolds to where students actually get stuck", "Keep the cognitive work with students"],
+    url: SML + "/webinars/plan-support-preserve-struggle-using-ai-scaffold-mathematical-thinking", kw: "math mathematics scaffold struggle hints planning differentiate" },
+  { id: "parenting", title: "Parenting in the Age of AI: Next Steps for Families", src: "academy", format: "live", date: "2026-12-05", time: "10:00 AM–12:00 PM ET", start: "20261205T150000Z", end: "20261205T170000Z", subject: "Families", grades: ["K–5", "6–8", "9–12"], motif: "family", credit: "1.5 PD hr",
+    desc: "A practical session for educators and families on talking with kids about AI, setting expectations at home, and partnering with schools.",
+    takeaways: ["Conversation starters for families", "Home norms that mirror classroom guardrails", "How to partner with your school on AI"],
+    url: SML + "/webinars/parenting-age-ai-next-steps-families", kw: "parents parenting families family home community kids" },
+  { id: "agents", title: "Agents in Action: Building Planning Partners", src: "academy", format: "live", date: "2026-12-08", time: "5:00–6:00 PM ET", start: "20261208T220000Z", end: "20261208T230000Z", subject: "Planning", grades: ["K–5", "6–8", "9–12"], motif: "agents", credit: "1 PD hr",
+    desc: "Build your own AI planning partner — an agent that knows your standards, your students, and your style — with Microsoft Copilot.",
+    takeaways: ["What an AI agent is (and isn't)", "Set instructions grounded in your curriculum", "Save hours on unit and lesson planning"],
+    url: SML + "/webinars/agents-action-building-planning-partners", kw: "agents agent copilot planning lesson plan time saving automate workload microsoft" },
+  { id: "math-discourse", title: "Making Thinking Visible: Using AI to Strengthen Mathematical Discourse", src: "academy", format: "live", date: "2026-12-15", time: "5:00–6:00 PM ET", start: "20261215T220000Z", end: "20261215T230000Z", subject: "Math", grades: ["K–5", "6–8"], motif: "math", credit: "1 PD hr",
+    desc: "Use AI to generate rich questions, sample student reasoning, and talk moves that get students explaining their mathematical thinking.",
+    takeaways: ["Generate talk moves and sentence frames", "Create sample student work to critique", "Center student voice in math"],
+    url: SML + "/webinars/making-thinking-visible-using-ai-strengthen-mathematical-discourse", kw: "math discourse discussion talk reasoning thinking questions" },
+  // ---- Upcoming live (SML) ----
+  { id: "hour-ai", title: "Hour of AI, Unplugged: Teaching AI Literacy in K–5 Without the Screens", src: "sml", format: "live", date: "2026-12-08", time: "6:00–7:00 PM ET", start: "20261208T230000Z", end: "20261209T000000Z", subject: "AI Literacy", grades: ["K–5"], motif: "k5", credit: "1 PD hr",
+    desc: "Hands-on, screen-free activities that teach young learners how AI works — patterns, data, and asking good questions.",
+    takeaways: ["Unplugged activities for K–5", "Explain AI with everyday analogies", "Build critical thinking early"],
+    url: SML + "/webinars/hour-ai-unplugged-teaching-ai-literacy-k-5-without-screens", kw: "elementary k-5 k5 young unplugged literacy screens hour of ai kids" },
+  // ---- In person ----
+  { id: "convening", title: "The Academy Convening 2027", src: "academy", format: "inperson", date: "2027-01-21", time: "Jan 21–23 · New York City", start: "20270121", end: "20270124", allDay: true, subject: "Leadership", grades: ["K–5", "6–8", "9–12", "Higher Ed"], motif: "convening", photo: "hands",
+    desc: "Three days of hands-on workshops, trainer-led labs, and conversations with union leaders and partners on the future of AI in public education.",
+    takeaways: ["Hands-on labs with national trainers", "Leadership track for affiliates", "Hear from AFT leaders and partners"],
+    url: "#/events", kw: "convening conference in person nyc new york event" },
+  { id: "inperson-uft", title: "Hands-On AI Lab at UFT Headquarters", src: "academy", format: "inperson", date: "2027-02-07", time: "Saturday · UFT HQ, NYC", start: "20270207T150000Z", end: "20270207T200000Z", subject: "Getting started", grades: ["K–5", "6–8", "9–12"], motif: "prompt", photo: "room", sample: true,
+    desc: "A full-day, in-person introduction to AI tools for instruction, with practice time and take-home resources. (Sample listing.)",
+    takeaways: ["Hands-on with Copilot and other tools", "Leave with three ready-to-use prompts", "Meet educators from your region"],
+    url: "#/events", kw: "in person workshop nyc uft beginner lab" },
+  // ---- On-demand (Academy) ----
+  { id: "essentials", title: "AI Essentials for Educators", src: "academy", format: "ondemand", date: "2026-09-15", time: "60 min", subject: "Getting started", grades: ["K–5", "6–8", "9–12", "Higher Ed"], motif: "prompt", credit: "1 PD hr", sample: true,
+    desc: "Start here. A 60-minute training that demystifies AI, introduces AFT's Commonsense Guardrails, gives you hands-on practice with Microsoft Copilot, and teaches the basics of prompting.",
+    takeaways: ["What generative AI is and how it works", "AFT's Commonsense Guardrails in practice", "Your first prompts in Copilot"],
+    url: "https://aka.ms/AI-AFT", kw: "beginner start intro introduction basics new prompting prompt copilot essentials getting started" },
+  { id: "ell", title: "Smart Supports: Using AI to Scaffold and Differentiate for English Learners", src: "academy", format: "ondemand", date: "2026-11-16", time: "60 min", subject: "English Learners", grades: ["K–5", "6–8", "9–12"], motif: "ell", credit: "1 PD hr",
+    desc: "Use AI to create leveled texts, vocabulary supports, and bilingual scaffolds that help multilingual learners access grade-level content.",
+    takeaways: ["Generate leveled versions of the same text", "Build vocabulary and sentence supports", "Keep rigor high for multilingual learners"],
+    url: SML + "/webinars/smart-supports-using-ai-scaffold-and-differentiate-english-learners-0", kw: "ell english learners multilingual esl ell differentiate differentiation translate language scaffold" },
+  { id: "math-entry", title: "Opening the Door: Using AI to Help Students Enter Mathematical Tasks", src: "academy", format: "ondemand", date: "2026-11-12", time: "60 min", subject: "Math", grades: ["6–8", "9–12"], motif: "math", credit: "1 PD hr",
+    desc: "Use AI to design entry points into rich math tasks so every student can get started — without lowering the ceiling.",
+    takeaways: ["Low-floor, high-ceiling task design", "Notice-and-wonder prompts", "Entry points for diverse learners"],
+    url: SML + "/webinars/opening-door-using-ai-help-students-enter-mathematical-tasks", kw: "math mathematics tasks entry access problem solving" },
+  { id: "thinking", title: "Who's Doing the Thinking? AI, Cognitive Offloading, and What's at Stake", src: "academy", format: "ondemand", date: "2026-10-27", time: "60 min", subject: "Ethics & Impact", grades: ["6–8", "9–12", "Higher Ed"], motif: "ethics", credit: "1 PD hr",
+    desc: "What happens to learning when students hand their thinking to AI? Research, classroom examples, and design moves that keep students cognitively engaged.",
+    takeaways: ["What the research says about offloading", "Assignment designs that resist shortcutting", "Talking with students about AI and effort"],
+    url: SML + "/webinars/whos-doing-thinking-ai-cognitive-offloading-and-whats-stake-2", kw: "cheating cognitive offloading thinking critical ethics integrity research students using ai plagiarism" },
+  { id: "access", title: "Access by Design: AI Tools for Accessible and Inclusive Instruction", src: "academy", format: "ondemand", date: "2026-10-06", time: "60 min", subject: "Accessibility", grades: ["K–5", "6–8", "9–12"], motif: "access", credit: "1 PD hr",
+    desc: "Use AI-powered tools — readers, captions, text simplification, and more — to design instruction that works for every learner from the start.",
+    takeaways: ["Built-in accessibility tools you already have", "UDL-aligned AI workflows", "Supporting students with IEPs and 504s"],
+    url: SML + "/webinars/access-design-ai-tools-accessible-and-inclusive-instruction", kw: "accessibility accessible inclusive special education sped iep 504 udl disabilities" },
+  // ---- SML: AI Educator Brain ----
+  { id: "year-ahead", title: "Ready or Not: The AI Educator's Guide to the Year Ahead", src: "sml", format: "ondemand", date: "2026-09-01", time: "60 min", subject: "Getting started", grades: ["K–5", "6–8", "9–12"], motif: "future", credit: "1 PD hr", series: "AI Educator Brain",
+    desc: "A back-to-school guide to the AI tools, policies, and classroom moves that matter most this year.",
+    takeaways: ["What changed in AI this year", "Setting classroom AI norms", "Quick wins for the first month"],
+    url: SML + "/webinars/ai-educators-guide-year-ahead", kw: "back to school year ahead start beginner norms policy" },
+  { id: "career", title: "The AI Educator Brain on Career Readiness", src: "sml", format: "ondemand", date: "2026-05-19", time: "60 min", subject: "Career Readiness", grades: ["9–12", "Higher Ed"], motif: "future", credit: "1 PD hr", series: "AI Educator Brain",
+    desc: "How AI is reshaping the world of work — and how to prepare students for careers that are changing fast.",
+    takeaways: ["Skills that matter in an AI economy", "Career-connected classroom activities", "CTE and AI"],
+    url: SML + "/webinars/ai-educator-brain-career-readiness-students-future-work", kw: "career cte jobs work future readiness high school" },
+  { id: "openai-series", title: "AFT/OpenAI Professional Learning Series", src: "sml", format: "ondemand", date: "2026-08-15", time: "Series", subject: "Getting started", grades: ["6–8", "9–12", "Higher Ed"], motif: "prompt", credit: "PD eligible",
+    desc: "A multi-part series from AFT and OpenAI on using ChatGPT thoughtfully for planning, feedback, and differentiation.",
+    takeaways: ["ChatGPT for lesson planning", "Feedback workflows", "Classroom-safe practices"],
+    url: SML + "/webinars/aftopenai-professional-learning-series", kw: "openai chatgpt series planning feedback" },
+  // ---- SML lessons / collections / podcast ----
+  { id: "guardrails", title: "Commonsense Guardrails for Using Technology in Schools", src: "sml", format: "lesson", date: "2025-06-04", time: "Handout", subject: "Privacy & Safety", grades: ["K–5", "6–8", "9–12", "Higher Ed"], motif: "guardrails",
+    desc: "AFT's guardrails for AI and technology in schools, as a classroom- and staff-room-ready handout.",
+    takeaways: ["Human judgment stays central", "Protect privacy and data", "Educators at the table on decisions"],
+    url: SML + "/teaching-resource/commonsense-guardrails-technology-schools", kw: "guardrails policy principles aft safety privacy rules" },
+  { id: "prompting", title: "Best Practices in Prompting with OpenAI", src: "sml", format: "lesson", date: "2026-03-10", time: "Resource", subject: "Getting started", grades: ["6–8", "9–12", "Higher Ed"], motif: "prompt",
+    desc: "A practical guide to writing clear, effective prompts for planning, differentiation, and feedback.",
+    takeaways: ["Role, task, context, format", "Iterate instead of starting over", "Prompt templates to copy"],
+    url: SML + "/teaching-resource/best-practices-prompting-openai-407893", kw: "prompt prompting prompts chatgpt write better beginner" },
+  { id: "collection", title: "K–12 Teaching in the Era of AI and Social Media", src: "sml", format: "collection", date: "2026-02-01", time: "Collection", subject: "AI Literacy", grades: ["K–5", "6–8", "9–12"], motif: "collection",
+    desc: "A curated collection of lessons on AI, media literacy, and social media — ready to teach across grade levels.",
+    takeaways: ["Lessons for every grade band", "Media literacy and misinformation", "Digital citizenship"],
+    url: SML + "/collections/k-12-teaching-ai-and-social-media", kw: "media literacy social media misinformation deepfake digital citizenship lessons collection" },
+  { id: "podcast", title: "The AI Educator Brain Podcast", src: "sml", format: "podcast", date: "2026-11-01", time: "Episodes", subject: "AI Literacy", grades: ["K–5", "6–8", "9–12", "Higher Ed"], motif: "podcast", series: "AI Educator Brain",
+    desc: "Kelly Booz and Sari Beth Rosenberg, with their AI teammate EdBrAIn, explore what AI means for teaching — one episode at a time.",
+    takeaways: ["Short, practical episodes", "Real teacher conversations", "Listen on your commute"],
+    url: "https://edbrain.transistor.fm/", kw: "podcast listen audio edbrain" },
+  { id: "msft-skills", title: "AI Skills for Educators (Microsoft Learn)", src: "academy", format: "collection", date: "2026-07-01", time: "Self-paced", subject: "Getting started", grades: ["K–5", "6–8", "9–12", "Higher Ed"], motif: "agents", partner: "Microsoft",
+    desc: "Self-paced modules from lead partner Microsoft on AI fundamentals and Copilot for education.",
+    takeaways: ["Self-paced modules", "Copilot for education", "Earn badges"],
+    url: "https://aka.ms/AISkillsForEducators", kw: "microsoft copilot learn self-paced modules badges" }
+];
+
+const FORMATS = { ondemand: "On-demand", live: "Live webinar", inperson: "In-person", lesson: "Lesson & handout", podcast: "Podcast", collection: "Collection" };
+const SOURCES = { academy: "Academy", sml: "Share My Lesson" };
+const GRADES = ["K–5", "6–8", "9–12", "Higher Ed"];
+const TODAY = new Date("2026-12-01T12:00:00-05:00");
+
+const PEOPLE = [
+  { who: "RW", name: "Rob Weil", role: "Director, National Academy for AI Instruction" },
+  { who: "KB", name: "Kelly Booz", role: "Director, Share My Lesson" },
+  { who: "LR", name: "Lizbeth Rodriguez", role: "National Trainer & Content Creator" },
+  { who: "RV", name: "Robyn Vitucci", role: "Policy & Logistics" }
+];
+
+const PARTNERS = [
+  { n: "AFT", logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxOTYgODAnPjxyZWN0IHg9JzInIHk9JzInIHdpZHRoPScxOTInIGhlaWdodD0nNzYnIGZpbGw9JyNlZmVmZWYnIHN0cm9rZT0nIzhmOGY4Zicgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PScxMiA4Jy8+PHRleHQgeD0nOTgnIHk9JzQwJyBkb21pbmFudC1iYXNlbGluZT0nY2VudHJhbCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J1NlZ29lIFVJLEFyaWFsLHNhbnMtc2VyaWYnIGZvbnQtd2VpZ2h0PSc3MDAnIGZvbnQtc2l6ZT0nMjknIGZpbGw9JyM2YTZhNmEnPkFGVCBMT0dPPC90ZXh0Pjwvc3ZnPg==", tall: true },
+  { n: "UFT", logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgNjUwJz48cmVjdCB4PScyJyB5PScyJyB3aWR0aD0nNzk2JyBoZWlnaHQ9JzY0NicgZmlsbD0nI2VmZWZlZicgc3Ryb2tlPScjOGY4ZjhmJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzEyIDgnLz48dGV4dCB4PSc0MDAnIHk9JzMyNScgZG9taW5hbnQtYmFzZWxpbmU9J2NlbnRyYWwnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmJyBmb250LXdlaWdodD0nNzAwJyBmb250LXNpemU9JzE0NycgZmlsbD0nIzZhNmE2YSc+VUZUIExPR088L3RleHQ+PC9zdmc+", tall: true },
+  { n: "Microsoft", logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMTcxJz48cmVjdCB4PScyJyB5PScyJyB3aWR0aD0nNzk2JyBoZWlnaHQ9JzE2NycgZmlsbD0nI2VmZWZlZicgc3Ryb2tlPScjOGY4ZjhmJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzEyIDgnLz48dGV4dCB4PSc0MDAnIHk9Jzg1LjUnIGRvbWluYW50LWJhc2VsaW5lPSdjZW50cmFsJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nU2Vnb2UgVUksQXJpYWwsc2Fucy1zZXJpZicgZm9udC13ZWlnaHQ9JzcwMCcgZm9udC1zaXplPSc2MicgZmlsbD0nIzZhNmE2YSc+TUlDUk9TT0ZUIExPR088L3RleHQ+PC9zdmc+" },
+  { n: "OpenAI", logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgMjE4Jz48cmVjdCB4PScyJyB5PScyJyB3aWR0aD0nNzk2JyBoZWlnaHQ9JzIxNCcgZmlsbD0nI2VmZWZlZicgc3Ryb2tlPScjOGY4ZjhmJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1kYXNoYXJyYXk9JzEyIDgnLz48dGV4dCB4PSc0MDAnIHk9JzEwOScgZG9taW5hbnQtYmFzZWxpbmU9J2NlbnRyYWwnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmJyBmb250LXdlaWdodD0nNzAwJyBmb250LXNpemU9Jzc4JyBmaWxsPScjNmE2YTZhJz5PUEVOQUkgTE9HTzwvdGV4dD48L3N2Zz4=" },
+  { n: "Anthropic", logo: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA4MDAgOTAnPjxyZWN0IHg9JzInIHk9JzInIHdpZHRoPSc3OTYnIGhlaWdodD0nODYnIGZpbGw9JyNlZmVmZWYnIHN0cm9rZT0nIzhmOGY4Zicgc3Ryb2tlLXdpZHRoPSczJyBzdHJva2UtZGFzaGFycmF5PScxMiA4Jy8+PHRleHQgeD0nNDAwJyB5PSc0NScgZG9taW5hbnQtYmFzZWxpbmU9J2NlbnRyYWwnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdTZWdvZSBVSSxBcmlhbCxzYW5zLXNlcmlmJyBmb250LXdlaWdodD0nNzAwJyBmb250LXNpemU9JzMyJyBmaWxsPScjNmE2YTZhJz5BTlRIUk9QSUMgTE9HTzwvdGV4dD48L3N2Zz4=" }
+];
+
+(() => {
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const byId = Object.fromEntries(DATA.map(d => [d.id, d]));
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const icon = (id, s = 16, cls = "") => `<svg width="${s}" height="${s}" class="${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+const MON = ["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"];
+const dt = d => new Date(d + "T12:00:00");
+const fmtDate = d => dt(d).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+const parseUTC = s => s.length === 8 ? new Date(+s.slice(0,4), +s.slice(4,6) - 1, +s.slice(6,8), 9) : new Date(Date.UTC(+s.slice(0,4), +s.slice(4,6) - 1, +s.slice(6,8), +s.slice(9,11), +s.slice(11,13)));
+
+// ---------- Brand poster thumbnails ----------
+const BLUE = "var(--aft-blue)", NAVY = "var(--aft-navy)", RED = "var(--aft-red)";
+const PAL = {
+  math: BLUE, ell: RED, access: NAVY, ethics: NAVY, agents: BLUE, family: RED, privacy: NAVY, future: BLUE,
+  k5: RED, guardrails: NAVY, podcast: RED, collection: BLUE, convening: NAVY, prompt: BLUE
+};
+const W = "var(--on-brand)";
+let N = NAVY, R = RED;
+function motif(m) {
+  switch (m) {
+    case "math": return `<g stroke="${W}" stroke-opacity=".22">${[...Array(9)].map((_, i) => `<line x1="${170 + i * 18}" y1="0" x2="${170 + i * 18}" y2="180"/>`).join("")}${[...Array(10)].map((_, i) => `<line x1="160" y1="${i * 18}" x2="320" y2="${i * 18}"/>`).join("")}</g><path d="M175 140 Q 225 20 300 60" fill="none" stroke="${R}" stroke-width="6" stroke-linecap="round"/><polygon points="230,120 290,120 260,72" fill="none" stroke="${W}" stroke-width="4"/><circle cx="300" cy="60" r="8" fill="${W}"/>`;
+    case "ell": return `<rect x="180" y="24" width="96" height="56" rx="6" fill="${W}"/><path d="M200 80 l-6 18 22-18z" fill="${W}"/><rect x="220" y="62" width="84" height="50" rx="6" fill="${N}" stroke="${W}" stroke-width="3"/><text x="228" y="62" font-size="24" font-weight="800" fill="${N}" font-family="Bahnschrift, Arial Narrow, sans-serif">Aa</text><text x="240" y="96" font-size="22" font-weight="800" fill="${W}" font-family="Bahnschrift, Arial Narrow, sans-serif">¡Sí!</text>`;
+    case "access": return `${[70, 52].map(r => `<circle cx="250" cy="76" r="${r}" fill="none" stroke="${W}" stroke-opacity=".35" stroke-width="3"/>`).join("")}<circle cx="250" cy="76" r="34" fill="none" stroke="${R}" stroke-width="6"/><circle cx="250" cy="58" r="7" fill="${W}"/><path d="M232 70 h36 M250 70 v22 l-10 18 M250 92 l10 18" stroke="${W}" stroke-width="5" stroke-linecap="round" fill="none"/>`;
+    case "ethics": return `<path d="M250 26 v104 M222 132 h56 M196 48 h108" stroke="${W}" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="250" cy="26" r="7" fill="${R}"/><path d="M196 48 l-20 44 M196 48 l20 44 M304 48 l-20 44 M304 48 l20 44" stroke="${W}" stroke-width="2.5" stroke-opacity=".7"/><path d="M172 92 a24 13 0 0 0 48 0z" fill="${W}"/><path d="M280 92 a24 13 0 0 0 48 0z" fill="${R}" stroke="${W}" stroke-width="2.5"/>`;
+    case "agents": return `<rect x="200" y="30" width="96" height="124" rx="6" fill="${W}"/><rect x="230" y="22" width="36" height="16" rx="3" fill="${N}" stroke="${W}" stroke-width="3"/>${[60, 90, 120].map((y, i) => `<path d="M214 ${y} l7 7 13 -14" fill="none" stroke="${i < 2 ? R : N}" stroke-opacity="${i < 2 ? 1 : .25}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="244" y="${y - 2}" width="${40 - i * 8}" height="6" fill="${N}" fill-opacity=".35"/>`).join("")}`;
+    case "family": return `<path d="M200 90 l50-44 50 44 v54 h-100z" fill="none" stroke="${W}" stroke-width="5" stroke-linejoin="round"/><circle cx="232" cy="112" r="10" fill="${W}"/><circle cx="268" cy="106" r="13" fill="${N}" stroke="${W}" stroke-width="3"/><circle cx="251" cy="126" r="7" fill="${W}"/>`;
+    case "privacy": return `<rect x="210" y="70" width="80" height="64" rx="6" fill="${W}"/><path d="M226 70 v-16 a24 24 0 0148 0 v16" fill="none" stroke="${W}" stroke-width="8"/><circle cx="250" cy="98" r="8" fill="${R}"/><rect x="246" y="100" width="8" height="18" rx="2" fill="${R}"/>`;
+    case "guardrails": return `<path d="M250 20 l52 20 v40 c0 34 -24 60 -52 68 c-28 -8 -52 -34 -52 -68 v-40z" fill="none" stroke="${W}" stroke-width="5"/><path d="M228 80 l16 16 32-32" fill="none" stroke="${R}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>`;
+    case "future": return `${[0,1,2,3,4].map(i => `<rect x="${190 + i * 24}" y="${130 - i * 22}" width="16" height="${20 + i * 22}" fill="${W}" fill-opacity="${.35 + i * .15}"/>`).join("")}<path d="M184 116 L300 32" stroke="${R}" stroke-width="6" stroke-linecap="round"/><path d="M282 30 h20 v20" fill="none" stroke="${R}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>`;
+    case "k5": return `<rect x="196" y="92" width="44" height="44" rx="3" fill="${W}"/><rect x="244" y="92" width="44" height="44" rx="3" fill="${N}" stroke="${W}" stroke-width="3"/><rect x="220" y="44" width="44" height="44" rx="3" fill="none" stroke="${W}" stroke-width="3"/><text x="208" y="125" font-size="28" font-weight="800" fill="${N}" font-family="Bahnschrift, Arial Narrow, sans-serif">A</text><text x="260" y="125" font-size="28" font-weight="800" fill="${W}" font-family="Bahnschrift, Arial Narrow, sans-serif">I</text><text x="234" y="77" font-size="26" font-weight="800" fill="${W}" font-family="Bahnschrift, Arial Narrow, sans-serif">+</text>`;
+    case "podcast": return `<g stroke-width="7" stroke-linecap="round">${[20,44,70,36,90,56,30,64,40].map((h, i) => `<line x1="${186 + i * 14}" y1="${80 - h / 2}" x2="${186 + i * 14}" y2="${80 + h / 2}" stroke="${i % 3 ? W : N}"/>`).join("")}</g>`;
+    case "collection": return `<rect x="222" y="22" width="70" height="92" rx="3" fill="${N}" stroke="${W}" stroke-width="2" transform="rotate(10 257 68)"/><rect x="214" y="28" width="70" height="92" rx="3" fill="${R}" stroke="${W}" stroke-width="2" transform="rotate(3 249 74)"/><rect x="202" y="34" width="70" height="92" rx="3" fill="${W}"/><rect x="212" y="48" width="44" height="7" fill="${R}"/><rect x="212" y="64" width="50" height="4" fill="${N}" fill-opacity=".45"/><rect x="212" y="74" width="40" height="4" fill="${N}" fill-opacity=".45"/><rect x="212" y="84" width="46" height="4" fill="${N}" fill-opacity=".45"/>`;
+    case "convening": return `<g fill="${W}">${[[180,90,16,90],[198,60,20,120],[220,100,14,80],[236,30,18,150],[256,74,22,106],[280,96,14,84],[296,54,18,126]].map(([x,y,w,h]) => `<rect x="${x}" y="${y}" width="${w}" height="${h}"/>`).join("")}</g><path d="M245 30 v-18" stroke="${W}" stroke-width="3"/><path d="M245 12 h18 l-4 5 4 5 h-18z" fill="${R}"/>`;
+    case "prompt": default: return `<rect x="184" y="34" width="120" height="96" rx="4" fill="none" stroke="${W}" stroke-width="4"/><rect x="184" y="34" width="120" height="16" fill="${W}"/><circle cx="194" cy="42" r="3" fill="${R}"/><rect x="198" y="64" width="64" height="7" fill="${W}"/><rect x="198" y="80" width="88" height="7" fill="${W}" fill-opacity=".6"/><rect x="198" y="96" width="40" height="7" fill="${W}" fill-opacity=".6"/><rect x="242" y="93" width="5" height="14" fill="${R}"/>`;
+  }
+}
+function thumbSVG(m) {
+  const bg = PAL[m] || PAL.prompt;
+  N = bg === NAVY ? BLUE : NAVY; R = bg === RED ? NAVY : RED;
+  const stripe = bg === RED ? NAVY : RED;
+  return `<svg viewBox="0 0 320 180" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+    <rect width="320" height="180" fill="${bg}"/><path d="M168 0 H320 V180 H118z" fill="#000" fill-opacity=".1"/>${motif(m)}
+    <rect y="166" width="320" height="4" fill="${W}"/><rect y="170" width="320" height="10" fill="${stripe}"/></svg>`;
+}function thumb(d, o = {}) {
+  const title = o.title !== false ? `<div class="thumb-title">${esc(o.short || d.title)}</div>` : "";
+  const badges = o.badges !== false ? `<div class="thumb-badges"><span class="badge src-${d.src}">${SOURCES[d.src]}</span><span class="badge">${FORMATS[d.format]}</span></div>` : "";
+  const play = o.play ? `<span class="play">${icon(["ondemand", "podcast"].includes(d.format) ? "play" : "arrow", 16)}</span>` : "";
+  const art = d.photo ? `<div class="thumb-photo" style="background-image:var(--ph-${d.photo})"></div>` : thumbSVG(d.motif);
+  return `<div class="thumb-wrap">${art}${badges}${title}${play}</div>`;
+}
+const shortTitle = t => { const s = t.split(":")[0]; return s.length > 32 && s.includes("?") ? s.slice(0, s.indexOf("?") + 1) : s; };
+const meta = d => `<span>${d.format === "live" || d.format === "inperson" ? fmtDate(d.date) : (d.format === "ondemand" ? "Recorded " + fmtDate(d.date) : (d.partner || SOURCES[d.src]))}</span><span class="sep">·</span><span>${esc(d.time)}</span>`;
+function card(d) {
+  return `<button class="card" data-open="${d.id}" aria-label="${esc(d.title)}">${thumb(d, { short: shortTitle(d.title), play: true })}
+    <div class="card-body"><div class="card-meta">${meta(d)}</div><h3>${esc(d.title)}</h3><p>${esc(d.desc)}</p>
+    <div class="tags">${d.credit ? `<span class="tag credit">${esc(d.credit)}</span>` : ""}<span class="tag">${esc(d.subject)}</span><span class="tag">${d.grades.length > 3 ? "All grades" : d.grades.join(", ")}</span>${d.sample ? `<span class="tag">Sample</span>` : ""}</div></div></button>`;
+}
+const mini = d => `<div class="mini">${thumb(d, { title: false, badges: false })}</div>`;
+
+// ---------- Home ----------
+const upcoming = () => DATA.filter(d => d.format === "live" && parseUTC(d.end) > TODAY).sort((a, b) => parseUTC(a.start) - parseUTC(b.start));
+function eventRow(d) {
+  const x = dt(d.date);
+  return `<div class="event"><div class="date-block"><small>${MON[x.getMonth()]}</small><b>${x.getDate()}</b></div>
+    <div><h3><button data-open="${d.id}">${esc(d.title)}</button></h3><div class="card-meta"><span class="badge src-${d.src}">${SOURCES[d.src]}</span><span>${esc(d.time)}</span>${d.credit ? `<span class="sep">·</span><span>${esc(d.credit)}</span>` : ""}</div></div>
+    <div class="event-actions"><button class="btn btn-ghost btn-sm" data-ics="${d.id}" aria-label="Add to calendar">${icon("cal")}</button><a class="btn btn-primary btn-sm" href="${d.url}" ${d.url.startsWith("#") ? "" : 'target="_blank" rel="noopener"'}>${d.format === "inperson" ? "Request a seat" : "Register"}</a></div></div>`;
+}
+function conveningCard() {
+  const c = byId.convening;
+  return `<div class="convening">${thumb(c, { title: false })}<div class="convening-body"><div class="eyebrow">In person · New York City</div><h3>The Academy Convening</h3><p><b style="color:var(--on-brand)">January 21–23, 2027.</b> ${esc(c.desc)}</p>
+    <div class="stack-row" style="margin-top:auto;padding-top:8px"><button class="btn btn-onbrand" data-open="convening">Learn more</button><button class="btn btn-outline-onbrand" data-ics="convening">${icon("cal")} Save the date</button></div></div></div>`;
+}
+function renderNext() {
+  const n = upcoming()[0] || byId.convening;
+  $("#hvcNext").textContent = `Next: ${fmtDate(n.date)} · ${shortTitle(n.title)}`;
+}
+function renderSML() {
+  const f = byId["year-ahead"];
+  $("#smlGrid").innerHTML = `<button class="card sml-feature" data-open="${f.id}">${thumb(f, { short: "Ready or Not", play: true })}<div class="card-body"><div class="card-meta"><span>AI Educator Brain</span><span class="sep">·</span><span>with Kelly Booz, Sari Beth Rosenberg &amp; EdBrAIn</span></div><h3>${esc(f.title)}</h3><p>${esc(f.desc)}</p><div class="tags"><span class="tag credit">${f.credit}</span><span class="tag">K–12</span></div></div></button>
+    <div class="sml-side">${["collection", "guardrails", "prompting", "career"].map(id => card(byId[id])).join("")}
+    <a class="podcast" href="https://edbrain.transistor.fm/" target="_blank" rel="noopener" style="grid-column:1/-1"><div class="wave"><i></i><i></i><i></i><i></i><i></i></div><div><b>Listen: The AI Educator Brain podcast</b><small>New episodes from Share My Lesson · Kelly Booz, Sari Beth Rosenberg &amp; EdBrAIn</small></div><span style="margin-left:auto">${icon("arrow", 20)}</span></a></div>`;
+}
+function renderHome() {
+  $("#homeRail").innerHTML = DATA.filter(d => d.format === "ondemand").sort((a, b) => b.date.localeCompare(a.date)).map(card).join("");
+  $("#homeEvents").innerHTML = upcoming().slice(0, 4).map(eventRow).join("");
+  $("#homeConvening").innerHTML = conveningCard();
+  renderSML();
+  const partners = PARTNERS.map(p => `<div class="partner"><img src="${p.logo}" alt="${p.n}" class="${p.tall ? "tall" : ""}"></div>`).join("");
+  $("#partners").innerHTML = partners;
+  $("#trustPartners").innerHTML = partners;
+  $("#trustLessons").innerHTML = ["guardrails", "essentials", "thinking", "year-ahead"].map(id => card(byId[id])).join("");
+  $("#pdLive").innerHTML = upcoming().filter(d => d.credit).map(eventRow).join("");
+  $("#pdOnDemand").innerHTML = DATA.filter(d => d.format === "ondemand" && d.credit).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 8).map(card).join("");
+  renderNext();
+}
+
+// ---------- Learning path ----------
+const PATH_OPTS = {
+  role: [["K–5", "K–5"], ["6–8", "6–8"], ["9–12", "9–12"], ["Higher Ed", "Higher ed"]],
+  level: [["new", "New to AI"], ["some", "Tried it a few times"], ["weekly", "Using it weekly"]],
+  focus: [["planning", "Planning time"], ["diff", "English learners"], ["math", "Math"], ["access", "Accessibility"], ["thinking", "Student thinking"], ["privacy", "Privacy & safety"], ["literacy", "AI literacy"]]
+};
+const FOCUS = { planning: ["agents", "prompting", "openai-series", "msft-skills"], diff: ["ell", "access", "prompting"], math: ["math-entry", "math-scaffold", "math-discourse"], access: ["access", "ell"], thinking: ["thinking", "career", "collection"], privacy: ["guardrails", "essentials", "thinking"], literacy: ["hour-ai", "collection", "podcast"] };
+const pathState = { role: "6–8", level: "new", focus: "diff" };
+function renderPath() {
+  $$(".path-form [data-group]").forEach(g => { const k = g.dataset.group; g.innerHTML = PATH_OPTS[k].map(([v, l]) => `<button class="chip ${pathState[k] === v ? "active" : ""}" data-v="${v}" aria-pressed="${pathState[k] === v}">${l}</button>`).join(""); });
+  const used = new Set(), fits = d => d.grades.includes(pathState.role);
+  const s1 = byId[{ new: "essentials", some: "prompting", weekly: "agents" }[pathState.level]]; used.add(s1.id);
+  const pool = FOCUS[pathState.focus].map(i => byId[i]);
+  const s2 = pool.find(d => !used.has(d.id) && d.format !== "live" && fits(d)) || pool.find(d => !used.has(d.id)) || byId.thinking; used.add(s2.id);
+  const live = upcoming().filter(d => !used.has(d.id));
+  const s3 = live.find(d => pool.includes(d) && fits(d)) || live.find(fits) || byId.podcast;
+  const why = [
+    { new: "Start with the foundations and AFT's guardrails.", some: "Sharpen your prompts so every tool works harder for you.", weekly: "Level up: build a planning partner of your own." }[pathState.level],
+    `Go deep on ${{ planning: "saving planning time", diff: "supporting English learners", math: "math instruction", access: "accessible, inclusive instruction", thinking: "keeping students doing the thinking", privacy: "privacy and safety", literacy: "teaching AI literacy" }[pathState.focus]} for ${pathState.role === "Higher Ed" ? "higher ed" : "grades " + pathState.role}.`,
+    s3.format === "live" ? `Join live on ${fmtDate(s3.date)}, ask questions, and earn PD credit.` : "Keep learning on the go."
+  ];
+  $("#pathSteps").innerHTML = [s1, s2, s3].map((d, i) => `<button class="step" data-open="${d.id}" style="animation-delay:${i * 80}ms"><span class="n">${i + 1}</span>${mini(d)}<span><small>${FORMATS[d.format]} · ${SOURCES[d.src]}${d.credit ? " · " + d.credit : ""}</small><b>${esc(d.title)}</b><span class="why">${icon("spark", 12, "spark")} ${why[i]}</span></span></button>`).join("");
+}
+
+// ---------- Library ----------
+const lib = { q: "", src: new Set(), format: new Set(), subject: new Set(), grade: new Set() };
+const SUBJECTS = [...new Set(DATA.map(d => d.subject))].sort();
+function libMatch(d, skip) {
+  const q = lib.q.trim().toLowerCase();
+  if (q && !(d.title + " " + d.desc + " " + d.kw + " " + d.subject).toLowerCase().includes(q)) return false;
+  if (skip !== "src" && lib.src.size && !lib.src.has(d.src)) return false;
+  if (skip !== "format" && lib.format.size && !lib.format.has(d.format)) return false;
+  if (skip !== "subject" && lib.subject.size && !lib.subject.has(d.subject)) return false;
+  if (skip !== "grade" && lib.grade.size && !d.grades.some(g => lib.grade.has(g))) return false;
+  return true;
+}
+function renderFilters() {
+  const grp = (key, title, opts) => `<div><h4>${title}</h4>${opts.map(([v, l]) => { const n = DATA.filter(d => libMatch(d, key) && (key === "grade" ? d.grades.includes(v) : d[key] === v)).length;
+    return `<label><input type="checkbox" data-f="${key}" value="${esc(v)}" ${lib[key].has(v) ? "checked" : ""}> ${esc(l)} <span class="count">${n}</span></label>`; }).join("")}</div>`;
+  $("#filters").innerHTML = grp("src", "Source", Object.entries(SOURCES)) + grp("format", "Format", Object.entries(FORMATS)) + grp("grade", "Grade band", GRADES.map(g => [g, g])) + grp("subject", "Topic", SUBJECTS.map(s => [s, s]));
+}
+function renderLib() {
+  const r = DATA.filter(d => libMatch(d)).sort((a, b) => (a.format === "live" ? 0 : 1) - (b.format === "live" ? 0 : 1) || b.date.localeCompare(a.date));
+  $("#libCount").textContent = `${r.length} result${r.length === 1 ? "" : "s"}`;
+  $("#libGrid").innerHTML = r.length ? r.map(card).join("") : `<div class="empty" style="grid-column:1/-1">Nothing matches yet. Try clearing a filter or <button class="link-arrow" data-open-ask>ask the Academy</button>.</div>`;
+  renderFilters();
+}
+
+// ---------- Events ----------
+function renderEvents() {
+  $("#eventsList").innerHTML = upcoming().map(eventRow).join("") + eventRow(byId["inperson-uft"]);
+  $("#eventsConvening").innerHTML = conveningCard();
+}
+
+// ---------- Modal ----------
+function openModal(id) {
+  const d = byId[id]; if (!d) return;
+  const isEvent = d.format === "live" || d.format === "inperson";
+  const cta = d.format === "live" ? "Register free" : d.format === "inperson" ? "Request a seat" : d.format === "ondemand" ? "Watch now" : d.format === "podcast" ? "Listen now" : "Open resource";
+  const related = DATA.filter(x => x.id !== d.id && (x.subject === d.subject || x.motif === d.motif)).slice(0, 3);
+  $("#modal").innerHTML = `<button class="close-btn" data-close aria-label="Close">${icon("close")}</button>${thumb(d)}
+    <div class="modal-body"><div><div class="card-meta">${meta(d)}${d.series ? `<span class="sep">·</span><span>${esc(d.series)}</span>` : ""}</div><h2 id="modalTitle" style="font-size:24px;margin:8px 0 10px">${esc(d.title)}</h2><p class="muted" style="margin:0">${esc(d.desc)}</p>
+      <div class="ai-sum"><div class="answer-head">${icon("spark", 14)} Key takeaways <span class="muted" style="font-weight:400">· AI-generated summary</span></div><ul id="takeaways"></ul></div>
+      ${related.length ? `<h4>Related</h4><div class="answer-sources">${related.map(r => `<button class="src" data-open="${r.id}">${mini(r)}<span><b>${esc(r.title)}</b><small>${FORMATS[r.format]} · ${SOURCES[r.src]}</small></span></button>`).join("")}</div>` : ""}</div>
+    <div class="modal-side"><a class="btn btn-primary" href="${d.url}" ${d.url.startsWith("#") ? "" : 'target="_blank" rel="noopener"'}>${cta} ${icon("arrow")}</a>
+      ${isEvent && d.start ? `<button class="btn btn-ghost" data-ics="${d.id}">${icon("cal")} Add to calendar</button>` : ""}
+      <div class="trust-card" style="padding:16px;box-shadow:none;border:1px solid var(--cp-border);gap:6px"><small class="muted">Who it's for</small><b style="font-size:14px">${d.grades.join(" · ")}</b><small class="muted" style="margin-top:6px">Topic</small><b style="font-size:14px">${esc(d.subject)}</b>${d.credit ? `<small class="muted" style="margin-top:6px">PD credit</small><b style="font-size:14px">${esc(d.credit)}</b>` : ""}<small class="muted" style="margin-top:6px">From</small><b style="font-size:14px">${d.partner ? esc(d.partner) : SOURCES[d.src]}</b></div>
+      ${d.sample ? `<small class="muted">Sample listing — title/details to confirm.</small>` : ""}</div></div>`;
+  show("#modal"); $("#modal .close-btn").focus();
+  const ul = $("#takeaways"); let i = 0;
+  const add = () => { if (i < d.takeaways.length) { ul.insertAdjacentHTML("beforeend", `<li style="animation:rise .3s ease">${esc(d.takeaways[i++])}</li>`); setTimeout(add, reduceMotion ? 0 : 180); } };
+  add();
+}
+
+// ---------- Ask the Academy (grounded retrieval) ----------
+const SYN = { ell: "english learners multilingual esl", esl: "ell multilingual", cheat: "cheating integrity offloading thinking", cheating: "offloading thinking integrity", safe: "privacy safety data", time: "planning agents workload", plan: "planning agents", planning: "agents prompt", elementary: "k-5 k5 young", kids: "k-5 families", parent: "families parenting", sped: "accessibility iep inclusive", special: "accessibility iep", disability: "accessibility", start: "beginner essentials intro", new: "beginner essentials intro", copilot: "microsoft agents", chatgpt: "openai privacy", math: "mathematics", media: "social misinformation", career: "cte jobs future", credit: "pd" };
+const STOP = new Set("a an the to of for my i me how do can with and in on is are what about use using ai help want this week your you it".split(" "));
+function retrieve(q) {
+  let toks = q.toLowerCase().replace(/[^a-z0-9\- ]/g, " ").split(/\s+/).filter(t => t && !STOP.has(t));
+  toks = toks.concat(...toks.map(t => (SYN[t] || SYN[t.replace(/s$/, "")] || "").split(" ").filter(Boolean)));
+  const scored = DATA.map(d => { const kw = d.kw.toLowerCase(), ti = d.title.toLowerCase(), su = d.subject.toLowerCase(), de = d.desc.toLowerCase();
+    let s = 0; toks.forEach(t => { if (t.length < 3) return; if (kw.includes(t)) s += 3; if (ti.includes(t)) s += 2; if (su.includes(t)) s += 2; if (de.includes(t)) s += 1; });
+    if (s && d.format === "live" && parseUTC(d.end) > TODAY) s += 1; return { d, s }; });
+  return scored.filter(x => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 3).map(x => x.d);
+}
+function compose(q, hits) {
+  if (!hits.length) return "I couldn't find that in Academy or Share My Lesson content yet. A great place to start is AI Essentials for Educators, or join an upcoming live webinar to ask a trainer directly.";
+  const [a, b, c] = hits;
+  const verb = d => d.format === "live" ? `join the live session on ${fmtDate(d.date)}` : d.format === "ondemand" ? "watch it on demand" : d.format === "podcast" ? "listen anytime" : "grab the resource";
+  let t = `Here's where I'd start: "${a.title}" from ${SOURCES[a.src]}. ${a.desc} You can ${verb(a)}.`;
+  if (b) t += ` Next, try "${shortTitle(b.title)}" (${FORMATS[b.format].toLowerCase()}).`;
+  if (c) t += ` To go further, "${shortTitle(c.title)}".`;
+  if (/privacy|safe|student data/.test((q + a.kw).toLowerCase())) t += " Remember: never paste student names or personal data into an AI tool — that's core to AFT's Commonsense Guardrails.";
+  return t;
+}
+function stream(el, text, done) {
+  if (reduceMotion) { el.textContent = text; done && done(); return; }
+  let i = 0; const caret = `<span class="caret"></span>`;
+  const step = () => { i = Math.min(text.length, i + 3); el.innerHTML = esc(text.slice(0, i)) + (i < text.length ? caret : ""); if (i < text.length) setTimeout(step, 14); else done && done(); };
+  step();
+}
+const srcList = hits => hits.length ? `<div class="answer-sources">${hits.map(d => `<button class="src" data-open="${d.id}">${mini(d)}<span><b>${esc(d.title)}</b><small>${FORMATS[d.format]} · ${SOURCES[d.src]}</small></span></button>`).join("")}</div>` : "";
+function askDrawer(q) {
+  if (!q.trim()) return;
+  const log = $("#drawerLog"), hits = retrieve(q);
+  log.insertAdjacentHTML("beforeend", `<div class="msg-user">${esc(q)}</div><div class="msg-ai"><div class="answer-head">${icon("spark", 14)} Academy guide</div><div class="answer-text"></div><div class="srcs"></div></div>`);
+  const last = log.lastElementChild; log.scrollTop = log.scrollHeight;
+  stream($(".answer-text", last), compose(q, hits), () => { $(".srcs", last).innerHTML = srcList(hits); log.scrollTop = log.scrollHeight; });
+}
+function openDrawer() {
+  const log = $("#drawerLog");
+  if (!log.children.length) log.innerHTML = `<div class="msg-ai"><div class="answer-head">${icon("spark", 14)} Hi! I'm the Academy guide.</div><div class="answer-text">Ask me anything about teaching with AI. I'll point you to Academy sessions and Share My Lesson resources made by educators — and I only answer from that library.</div><div class="chips">${["Help me differentiate for ELs", "What's live this month?", "Teach AI literacy to 2nd graders", "Can I get PD credit?"].map(q => `<button class="chip" data-dq="${q}">${q}</button>`).join("")}</div></div>`;
+  show("#drawer"); setTimeout(() => $("#drawerInput").focus(), 50);
+}
+
+// ---------- Calendar ----------
+function ics(id) {
+  const d = byId[id]; const stamp = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
+  const when = d.allDay ? `DTSTART;VALUE=DATE:${d.start}\r\nDTEND;VALUE=DATE:${d.end}` : `DTSTART:${d.start}\r\nDTEND:${d.end}`;
+  const body = `BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//NAAI//Prototype//EN\r\nBEGIN:VEVENT\r\nUID:${d.id}@aiinstruction.org\r\nDTSTAMP:${stamp}\r\n${when}\r\nSUMMARY:${d.title.replace(/,/g, "\\,")}\r\nDESCRIPTION:${d.desc.replace(/,/g, "\\,")} ${d.url.startsWith("#") ? "" : d.url}\r\nLOCATION:${d.format === "inperson" ? "New York\\, NY" : "Online"}\r\nEND:VEVENT\r\nEND:VCALENDAR\r\n`;
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([body], { type: "text/calendar" })); a.download = d.id + ".ics"; a.click();
+  toast("Calendar invite downloaded");
+}
+
+// ---------- UI plumbing ----------
+function show(sel) { $(sel).classList.add("show"); $("#scrim").classList.add("show"); document.body.style.overflow = "hidden"; }
+function closeAll() { ["#modal", "#drawer", "#scrim"].forEach(s => $(s).classList.remove("show")); document.body.style.overflow = ""; }
+let tt; function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("show"), 2400); }
+
+const ROUTES = { "": "home", learn: "learn", events: "events", pd: "pd", guardrails: "guardrails" };
+function route() {
+  const key = (location.hash.replace(/^#\/?/, "").split(/[?/]/)[0]) || "";
+  const page = ROUTES[key] || "home";
+  $$(".page").forEach(p => p.classList.toggle("active", p.dataset.page === page));
+  $$(".nav-links a").forEach(a => a.classList.toggle("active", a.dataset.route === page));
+  $("#navLinks").classList.remove("open");
+  document.title = (page === "home" ? "" : $(`[data-route="${page}"]`).textContent + " · ") + "National Academy for AI Instruction";
+  closeAll(); window.scrollTo(0, 0);
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-open],[data-ics],[data-close],[data-open-ask],[data-dq],[data-v],[data-toast],[data-scroll],[data-lib-src]");
+  if (!t) { if (e.target.id === "scrim") closeAll(); return; }
+  if (t.dataset.ics) { e.preventDefault(); e.stopPropagation(); ics(t.dataset.ics); return; }
+  if (t.dataset.open) { e.preventDefault(); openModal(t.dataset.open); return; }
+  if ("close" in t.dataset) { closeAll(); return; }
+  if ("openAsk" in t.dataset) { closeAll(); openDrawer(); return; }
+  if (t.dataset.dq) { askDrawer(t.dataset.dq); return; }
+  if (t.dataset.v) { pathState[t.closest("[data-group]").dataset.group] = t.dataset.v; renderPath(); return; }
+  if (t.dataset.scroll) { document.getElementById(t.dataset.scroll).scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+  if (t.dataset.libSrc) { lib.src = new Set([t.dataset.libSrc]); renderLib(); return; }
+  if (t.dataset.toast && t.tagName === "A") { e.preventDefault(); toast(t.dataset.toast); }
+});
+document.addEventListener("submit", e => {
+  const f = e.target; e.preventDefault();
+  if (f.id === "drawerAsk") { askDrawer($("#drawerInput").value); $("#drawerInput").value = ""; }
+  else if (f.dataset.toast) { toast(f.dataset.toast.replace(/&rsquo;/g, "’")); f.reset(); }
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") closeAll();
+  if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) { e.preventDefault(); openDrawer(); }
+});
+$("#filters").addEventListener("change", e => { const c = e.target; if (!c.dataset.f) return; lib[c.dataset.f][c.checked ? "add" : "delete"](c.value); renderLib(); });
+$("#libSearch").addEventListener("input", e => { lib.q = e.target.value; renderLib(); });
+$("#menuBtn").addEventListener("click", () => { const n = $("#navLinks"); n.classList.toggle("open"); $("#menuBtn").setAttribute("aria-expanded", n.classList.contains("open")); });
+
+
+/* Wireframe: replace illustrated lesson thumbnails with neutral image placeholders */
+thumbSVG = () => `<svg viewBox="0 0 320 180" preserveAspectRatio="none" aria-hidden="true"><rect width="320" height="180" fill="#dedede"/><path d="M0 0L320 180M320 0L0 180" stroke="#bdbdbd" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`;
+
+renderHome(); renderPath(); renderLib(); renderEvents();
+addEventListener("hashchange", route); route();
+})();
+
+</script>
+</body>
+</html>
